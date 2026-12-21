@@ -1,327 +1,7 @@
 {
   "schemaVersion": 10,
-  "updatedAt": "2026-12-20T23:51:17.305991+00:00",
+  "updatedAt": "2026-12-21T06:19:59.525869+00:00",
   "snapshots": [
-    {
-      "date": "2026-08-22",
-      "generatedAt": "2026-08-22T23:50:04.880587+00:00",
-      "top5": [
-        {
-          "ticker": "MU",
-          "rank": 1,
-          "score": 8.121981290313032,
-          "price": 966.780029296875,
-          "status": "YELLOW"
-        },
-        {
-          "ticker": "GOOGL",
-          "rank": 2,
-          "score": 7.687826536146385,
-          "price": 344.82000732421875,
-          "status": "YELLOW"
-        },
-        {
-          "ticker": "TXN",
-          "rank": 3,
-          "score": 7.661895651753637,
-          "price": 264.3599853515625,
-          "status": "RED"
-        },
-        {
-          "ticker": "CSCO",
-          "rank": 4,
-          "score": 7.624118511436808,
-          "price": 111.04000091552734,
-          "status": "GREEN"
-        },
-        {
-          "ticker": "SHOP.TO",
-          "rank": 5,
-          "score": 7.6169867024642715,
-          "price": 205.6300048828125,
-          "status": "YELLOW"
-        }
-      ],
-      "universe": [
-        {
-          "ticker": "MU",
-          "rank": 1,
-          "rawScore": 8.043580307756127,
-          "stableScore": 8.121981290313032,
-          "status": "YELLOW",
-          "inTop5": true,
-          "price": 966.780029296875
-        },
-        {
-          "ticker": "GOOGL",
-          "rank": 2,
-          "rawScore": 7.540052854308112,
-          "stableScore": 7.687826536146385,
-          "status": "YELLOW",
-          "inTop5": true,
-          "price": 344.82000732421875
-        },
-        {
-          "ticker": "TXN",
-          "rank": 3,
-          "rawScore": 7.331534352869428,
-          "stableScore": 7.661895651753637,
-          "status": "RED",
-          "inTop5": true,
-          "price": 264.3599853515625
-        },
-        {
-          "ticker": "CSCO",
-          "rank": 4,
-          "rawScore": 7.381916222924154,
-          "stableScore": 7.624118511436808,
-          "status": "GREEN",
-          "inTop5": true,
-          "price": 111.04000091552734
-        },
-        {
-          "ticker": "SHOP.TO",
-          "rank": 5,
-          "rawScore": 7.381671751951215,
-          "stableScore": 7.6169867024642715,
-          "status": "YELLOW",
-          "inTop5": true,
-          "price": 205.6300048828125
-        },
-        {
-          "ticker": "LDO.MI",
-          "rank": 6,
-          "rawScore": 7.5854292595540285,
-          "stableScore": 7.398564103061537,
-          "status": "GREEN",
-          "inTop5": false,
-          "price": 56.25
-        },
-        {
-          "ticker": "AMD",
-          "rank": 7,
-          "rawScore": 7.462097548498008,
-          "stableScore": 7.318472734509175,
-          "status": "GREEN",
-          "inTop5": false,
-          "price": 473.25
-        },
-        {
-          "ticker": "BP.L",
-          "rank": 8,
-          "rawScore": 6.936676964836458,
-          "stableScore": 7.129097876610338,
-          "status": "YELLOW",
-          "inTop5": false,
-          "price": 549.5
-        },
-        {
-          "ticker": "RIO.AX",
-          "rank": 9,
-          "rawScore": 6.677617332708369,
-          "stableScore": 7.0422540728789835,
-          "status": "YELLOW",
-          "inTop5": false,
-          "price": 175.3800048828125
-        },
-        {
-          "ticker": "ECL",
-          "rank": 10,
-          "rawScore": 6.852284281679034,
-          "stableScore": 6.970985444319262,
-          "status": "RED",
-          "inTop5": false,
-          "price": 281.6300048828125
-        },
-        {
-          "ticker": "C",
-          "rank": 11,
-          "rawScore": 6.629196463690271,
-          "stableScore": 6.849925602459432,
-          "status": "YELLOW",
-          "inTop5": false,
-          "price": 131.64999389648438
-        },
-        {
-          "ticker": "RACE.MI",
-          "rank": 12,
-          "rawScore": 6.707166309153304,
-          "stableScore": 6.842401173614126,
-          "status": "YELLOW",
-          "inTop5": false,
-          "price": 371.1000061035156
-        },
-        {
-          "ticker": "MAR",
-          "rank": 13,
-          "rawScore": 6.821363516283027,
-          "stableScore": 6.833747627955239,
-          "status": "YELLOW",
-          "inTop5": false,
-          "price": 356.3900146484375
-        },
-        {
-          "ticker": "AXP",
-          "rank": 14,
-          "rawScore": 6.495872018479652,
-          "stableScore": 6.799404041904536,
-          "status": "YELLOW",
-          "inTop5": false,
-          "price": 336.0
-        },
-        {
-          "ticker": "UNA.AS",
-          "rank": 15,
-          "rawScore": 7.051272042983964,
-          "stableScore": 6.784957761745205,
-          "status": "RED",
-          "inTop5": false,
-          "price": 54.59000015258789
-        },
-        {
-          "ticker": "LMT",
-          "rank": 16,
-          "rawScore": 6.847724508180018,
-          "stableScore": 6.743713235488007,
-          "status": "RED",
-          "inTop5": false,
-          "price": 563.5700073242188
-        },
-        {
-          "ticker": "ABBN.SW",
-          "rank": 17,
-          "rawScore": 6.669747155720621,
-          "stableScore": 6.726012507523787,
-          "status": "GREEN",
-          "inTop5": false,
-          "price": 80.19999694824219
-        },
-        {
-          "ticker": "UNH",
-          "rank": 18,
-          "rawScore": 6.883069531615092,
-          "stableScore": 6.679316122347998,
-          "status": "RED",
-          "inTop5": false,
-          "price": 390.1099853515625
-        },
-        {
-          "ticker": "WFC",
-          "rank": 19,
-          "rawScore": 6.636186176978615,
-          "stableScore": 6.676433483759677,
-          "status": "YELLOW",
-          "inTop5": false,
-          "price": 83.83999633789062
-        },
-        {
-          "ticker": "DTE.DE",
-          "rank": 20,
-          "rawScore": 6.5730349540303035,
-          "stableScore": 6.671893168685528,
-          "status": "RED",
-          "inTop5": false,
-          "price": 28.940000534057617
-        },
-        {
-          "ticker": "VOLV-B.ST",
-          "rank": 21,
-          "rawScore": 6.490276782659061,
-          "stableScore": 6.593016842459148,
-          "status": "YELLOW",
-          "inTop5": false,
-          "price": 342.79998779296875
-        },
-        {
-          "ticker": "CRM",
-          "rank": 22,
-          "rawScore": 6.571580832382956,
-          "stableScore": 6.571580832382955,
-          "status": "YELLOW",
-          "inTop5": false,
-          "price": 209.1699981689453
-        },
-        {
-          "ticker": "ABT",
-          "rank": 23,
-          "rawScore": 6.678284853094942,
-          "stableScore": 6.5330821429166175,
-          "status": "RED",
-          "inTop5": false,
-          "price": 116.63999938964844
-        },
-        {
-          "ticker": "8001.T",
-          "rank": 24,
-          "rawScore": 6.318508013222337,
-          "stableScore": 6.482573784988581,
-          "status": "RED",
-          "inTop5": false,
-          "price": 2080.0
-        },
-        {
-          "ticker": "UL",
-          "rank": 25,
-          "rawScore": 6.607508032566617,
-          "stableScore": 6.432035780415513,
-          "status": "RED",
-          "inTop5": false,
-          "price": 64.13999938964844
-        },
-        {
-          "ticker": "UPS",
-          "rank": 26,
-          "rawScore": 6.298203315656221,
-          "stableScore": 6.272093220230731,
-          "status": "RED",
-          "inTop5": false,
-          "price": 102.01000213623047
-        },
-        {
-          "ticker": "8306.T",
-          "rank": 27,
-          "rawScore": 5.975676417431266,
-          "stableScore": 6.06988005227195,
-          "status": "YELLOW",
-          "inTop5": false,
-          "price": 3508.0
-        },
-        {
-          "ticker": "BA.L",
-          "rank": 28,
-          "rawScore": 5.943586999011021,
-          "stableScore": 5.943586999011021,
-          "status": "RED",
-          "inTop5": false,
-          "price": 2126.0
-        },
-        {
-          "ticker": "6501.T",
-          "rank": 29,
-          "rawScore": 5.929213390332724,
-          "stableScore": 5.929213390332724,
-          "status": "RED",
-          "inTop5": false,
-          "price": 5196.0
-        },
-        {
-          "ticker": "TD.TO",
-          "rank": 30,
-          "rawScore": 5.042914474539232,
-          "stableScore": 5.042914474539232,
-          "status": "RED",
-          "inTop5": false,
-          "price": 161.24000549316406
-        }
-      ],
-      "changes": {
-        "date": "2026-08-22",
-        "entered": [],
-        "exited": [],
-        "removedReasons": [],
-        "unchangedCount": 5
-      }
-    },
     {
       "date": "2026-08-23",
       "generatedAt": "2026-08-23T23:57:35.833074+00:00",
@@ -39812,6 +39492,335 @@
         "removedReasons": [],
         "unchangedCount": 5
       }
+    },
+    {
+      "date": "2026-12-21",
+      "generatedAt": "2026-12-21T06:19:59.525869+00:00",
+      "top5": [
+        {
+          "ticker": "AVGO",
+          "rank": 1,
+          "score": 7.880350300556109,
+          "price": 391.04998779296875,
+          "status": "YELLOW"
+        },
+        {
+          "ticker": "SU.TO",
+          "rank": 2,
+          "score": 7.7892829384967985,
+          "price": 95.19000244140625,
+          "status": "GREEN"
+        },
+        {
+          "ticker": "6367.T",
+          "rank": 3,
+          "score": 7.771687338921956,
+          "price": 23460.0,
+          "status": "YELLOW"
+        },
+        {
+          "ticker": "8058.T",
+          "rank": 4,
+          "score": 7.4383864513192846,
+          "price": 5100.0,
+          "status": "YELLOW"
+        },
+        {
+          "ticker": "BLK",
+          "rank": 5,
+          "score": 7.205901989009663,
+          "price": 1106.31005859375,
+          "status": "YELLOW"
+        }
+      ],
+      "universe": [
+        {
+          "ticker": "AVGO",
+          "rank": 1,
+          "rawScore": 7.877546473127077,
+          "stableScore": 7.880350300556109,
+          "status": "YELLOW",
+          "inTop5": true,
+          "price": 391.04998779296875
+        },
+        {
+          "ticker": "SU.TO",
+          "rank": 2,
+          "rawScore": 8.508276025789975,
+          "stableScore": 7.7892829384967985,
+          "status": "GREEN",
+          "inTop5": true,
+          "price": 95.19000244140625
+        },
+        {
+          "ticker": "6367.T",
+          "rank": 3,
+          "rawScore": 8.023764905872964,
+          "stableScore": 7.771687338921956,
+          "status": "YELLOW",
+          "inTop5": true,
+          "price": 23460.0
+        },
+        {
+          "ticker": "8058.T",
+          "rank": 4,
+          "rawScore": 7.294377155655195,
+          "stableScore": 7.4383864513192846,
+          "status": "YELLOW",
+          "inTop5": true,
+          "price": 5100.0
+        },
+        {
+          "ticker": "PH",
+          "rank": 5,
+          "rawScore": 7.8729751267383685,
+          "stableScore": 7.250335907116272,
+          "status": "GREEN",
+          "inTop5": false,
+          "price": 939.6900024414062
+        },
+        {
+          "ticker": "IBM",
+          "rank": 6,
+          "rawScore": 7.642486350672057,
+          "stableScore": 7.232929604866248,
+          "status": "YELLOW",
+          "inTop5": false,
+          "price": 276.5799865722656
+        },
+        {
+          "ticker": "SPGI",
+          "rank": 7,
+          "rawScore": 7.763081351445276,
+          "stableScore": 7.223038278683937,
+          "status": "GREEN",
+          "inTop5": false,
+          "price": 461.3299865722656
+        },
+        {
+          "ticker": "BLK",
+          "rank": 8,
+          "rawScore": 6.751633051264607,
+          "stableScore": 7.205901989009663,
+          "status": "YELLOW",
+          "inTop5": true,
+          "price": 1106.31005859375
+        },
+        {
+          "ticker": "BHP.AX",
+          "rank": 9,
+          "rawScore": 7.453687389474583,
+          "stableScore": 7.201807533142976,
+          "status": "GREEN",
+          "inTop5": false,
+          "price": 57.72999954223633
+        },
+        {
+          "ticker": "SONY",
+          "rank": 10,
+          "rawScore": 7.434172794384262,
+          "stableScore": 7.162218017122747,
+          "status": "YELLOW",
+          "inTop5": false,
+          "price": 25.469999313354492
+        },
+        {
+          "ticker": "RTX",
+          "rank": 11,
+          "rawScore": 7.584372136285573,
+          "stableScore": 7.12356840874428,
+          "status": "YELLOW",
+          "inTop5": false,
+          "price": 201.6999969482422
+        },
+        {
+          "ticker": "HON",
+          "rank": 12,
+          "rawScore": 7.638028315864698,
+          "stableScore": 7.055657774577501,
+          "status": "RED",
+          "inTop5": false,
+          "price": 227.5
+        },
+        {
+          "ticker": "BA.L",
+          "rank": 13,
+          "rawScore": 7.729309872415776,
+          "stableScore": 7.021851274569411,
+          "status": "RED",
+          "inTop5": false,
+          "price": 2040.0
+        },
+        {
+          "ticker": "MDT",
+          "rank": 14,
+          "rawScore": 7.646116783779552,
+          "stableScore": 7.010883208604129,
+          "status": "GREEN",
+          "inTop5": false,
+          "price": 93.20999908447266
+        },
+        {
+          "ticker": "LDO.MI",
+          "rank": 15,
+          "rawScore": 6.610230162421178,
+          "stableScore": 6.964197730605751,
+          "status": "YELLOW",
+          "inTop5": false,
+          "price": 56.939998626708984
+        },
+        {
+          "ticker": "GE",
+          "rank": 16,
+          "rawScore": 6.500625383847385,
+          "stableScore": 6.812049720386539,
+          "status": "YELLOW",
+          "inTop5": false,
+          "price": 339.44000244140625
+        },
+        {
+          "ticker": "ERIC-B.ST",
+          "rank": 17,
+          "rawScore": 7.24557728396873,
+          "stableScore": 6.674928549304255,
+          "status": "RED",
+          "inTop5": false,
+          "price": 109.25
+        },
+        {
+          "ticker": "VOLV-B.ST",
+          "rank": 18,
+          "rawScore": 7.1282705875977905,
+          "stableScore": 6.662658665220329,
+          "status": "YELLOW",
+          "inTop5": false,
+          "price": 335.1000061035156
+        },
+        {
+          "ticker": "LIN",
+          "rank": 19,
+          "rawScore": 6.918094215327503,
+          "stableScore": 6.58124863326311,
+          "status": "RED",
+          "inTop5": false,
+          "price": 494.1499938964844
+        },
+        {
+          "ticker": "JNJ",
+          "rank": 20,
+          "rawScore": 7.031153218053166,
+          "stableScore": 6.456946246971793,
+          "status": "RED",
+          "inTop5": false,
+          "price": 254.11000061035156
+        },
+        {
+          "ticker": "HLT",
+          "rank": 21,
+          "rawScore": 6.494138651634654,
+          "stableScore": 6.406520069893386,
+          "status": "YELLOW",
+          "inTop5": false,
+          "price": 350.5899963378906
+        },
+        {
+          "ticker": "ULVR.L",
+          "rank": 22,
+          "rawScore": 6.551374445247717,
+          "stableScore": 6.35803350171213,
+          "status": "RED",
+          "inTop5": false,
+          "price": 5011.0
+        },
+        {
+          "ticker": "BN.TO",
+          "rank": 23,
+          "rawScore": 6.48420614852004,
+          "stableScore": 6.341822708947794,
+          "status": "RED",
+          "inTop5": false,
+          "price": 59.56999969482422
+        },
+        {
+          "ticker": "UL",
+          "rank": 24,
+          "rawScore": 6.085092779787839,
+          "stableScore": 6.245387129641458,
+          "status": "RED",
+          "inTop5": false,
+          "price": 63.88999938964844
+        },
+        {
+          "ticker": "6902.T",
+          "rank": 25,
+          "rawScore": 6.272220846458069,
+          "stableScore": 6.11447560415806,
+          "status": "RED",
+          "inTop5": false,
+          "price": 1984.0
+        },
+        {
+          "ticker": "GILD",
+          "rank": 26,
+          "rawScore": 6.730844431896204,
+          "stableScore": 5.969127562650794,
+          "status": "RED",
+          "inTop5": false,
+          "price": 156.55999755859375
+        },
+        {
+          "ticker": "ANZ.AX",
+          "rank": 27,
+          "rawScore": 6.447346395798275,
+          "stableScore": 5.8444783191375125,
+          "status": "RED",
+          "inTop5": false,
+          "price": 37.209999084472656
+        },
+        {
+          "ticker": "WMT",
+          "rank": 28,
+          "rawScore": 6.118442519397273,
+          "stableScore": 5.8067242944749,
+          "status": "RED",
+          "inTop5": false,
+          "price": 121.77999877929688
+        },
+        {
+          "ticker": "DE",
+          "rank": 29,
+          "rawScore": 6.066804543119058,
+          "stableScore": 5.725126385196151,
+          "status": "RED",
+          "inTop5": false,
+          "price": 622.72998046875
+        },
+        {
+          "ticker": "TRN.MI",
+          "rank": 30,
+          "rawScore": 5.840622845314419,
+          "stableScore": 5.605503640422663,
+          "status": "RED",
+          "inTop5": false,
+          "price": 9.42199993133545
+        },
+        {
+          "ticker": "TSLA",
+          "rank": 31,
+          "rawScore": 5.755265435809979,
+          "stableScore": 5.587358711963554,
+          "status": "RED",
+          "inTop5": false,
+          "price": 393.3299865722656
+        }
+      ],
+      "changes": {
+        "date": "2026-12-21",
+        "entered": [],
+        "exited": [],
+        "removedReasons": [],
+        "unchangedCount": 5
+      }
     }
   ],
   "validations": [
@@ -45684,6 +45693,56 @@
       "returnPct": 1.7530725132537839,
       "positive": true,
       "validatedAt": "2026-12-20"
+    },
+    {
+      "selectionDate": "2026-09-22",
+      "ticker": "MDT",
+      "horizonDays": 90,
+      "startPrice": 90.7699966430664,
+      "endPrice": 93.20999908447266,
+      "returnPct": 2.6881156016795194,
+      "positive": true,
+      "validatedAt": "2026-12-21"
+    },
+    {
+      "selectionDate": "2026-09-22",
+      "ticker": "PH",
+      "horizonDays": 90,
+      "startPrice": 964.8499755859375,
+      "endPrice": 939.6900024414062,
+      "returnPct": -2.607656504240674,
+      "positive": false,
+      "validatedAt": "2026-12-21"
+    },
+    {
+      "selectionDate": "2026-10-22",
+      "ticker": "PH",
+      "horizonDays": 60,
+      "startPrice": 893.2100219726562,
+      "endPrice": 939.6900024414062,
+      "returnPct": 5.203701181733145,
+      "positive": true,
+      "validatedAt": "2026-12-21"
+    },
+    {
+      "selectionDate": "2026-10-22",
+      "ticker": "MDT",
+      "horizonDays": 60,
+      "startPrice": 96.58999633789062,
+      "endPrice": 93.20999908447266,
+      "returnPct": -3.4993243416161612,
+      "positive": false,
+      "validatedAt": "2026-12-21"
+    },
+    {
+      "selectionDate": "2026-12-01",
+      "ticker": "SU.TO",
+      "horizonDays": 20,
+      "startPrice": 95.41000366210938,
+      "endPrice": 95.19000244140625,
+      "returnPct": -0.2305850668261722,
+      "positive": false,
+      "validatedAt": "2026-12-21"
     }
   ]
 }
