@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:34:39.890567+00:00",
+  "generatedAt": "2026-12-26T12:52:23.497093+00:00",
   "screenedCount": 22,
   "validCount": 21,
   "strategy": {
@@ -32,7 +32,7 @@
         "currentPrice": 9192.0,
         "currentStatus": "GREEN",
         "monthlyRegime": "GREEN",
-        "weeklyRegime": "YELLOW",
+        "weeklyRegime": "GREEN",
         "heldMonths": 4,
         "returnSinceEntryPct": 0.09800718719372714,
         "dataUnavailable": false
@@ -46,9 +46,9 @@
         "status": "ACTIVE",
         "reason": "Selezione iniziale ETF & PAC Coach",
         "currentPrice": 27337.5,
-        "currentStatus": "YELLOW",
+        "currentStatus": "GREEN",
         "monthlyRegime": "GREEN",
-        "weeklyRegime": "YELLOW",
+        "weeklyRegime": "GREEN",
         "heldMonths": 4,
         "returnSinceEntryPct": -0.7443042570572711,
         "dataUnavailable": false
@@ -80,7 +80,7 @@
         "currentPrice": 138.02999877929688,
         "currentStatus": "GREEN",
         "monthlyRegime": "GREEN",
-        "weeklyRegime": "YELLOW",
+        "weeklyRegime": "GREEN",
         "heldMonths": 4,
         "returnSinceEntryPct": -0.576246518192336,
         "dataUnavailable": false
@@ -96,7 +96,7 @@
         "currentPrice": 170.36000061035156,
         "currentStatus": "GREEN",
         "monthlyRegime": "GREEN",
-        "weeklyRegime": "YELLOW",
+        "weeklyRegime": "GREEN",
         "heldMonths": 4,
         "returnSinceEntryPct": 1.9265293959924268,
         "dataUnavailable": false
@@ -145,11 +145,11 @@
       "currentDrawdown": -13.941705245818914,
       "volatility": 12.907014826914997,
       "monthlyRegime": "GREEN",
-      "weeklyRegime": "YELLOW",
+      "weeklyRegime": "GREEN",
       "monthlyTrendScore": 8.5,
-      "weeklyTrendScore": 6.0,
-      "trendScore": 7.749999999999999,
-      "score": 7.700192954416902,
+      "weeklyTrendScore": 8.5,
+      "trendScore": 8.5,
+      "score": 7.812692954416903,
       "status": "GREEN",
       "verdict": "ADATTO AL PAC",
       "pacAction": "Mantieni la rata ordinaria.",
@@ -636,7 +636,7 @@
         }
       ],
       "historyStart": "2016-12-31",
-      "summary": "Costi 7.0/10 · diversificazione 9.7/10 · robustezza 6.2/10 · trend lungo 7.7/10."
+      "summary": "Costi 7.0/10 · diversificazione 9.7/10 · robustezza 6.2/10 · trend lungo 8.5/10."
     },
     {
       "ticker": "SSAC.L",
@@ -660,14 +660,14 @@
       "currentDrawdown": -2.4928397157101934,
       "volatility": 13.80360919291703,
       "monthlyRegime": "GREEN",
-      "weeklyRegime": "YELLOW",
+      "weeklyRegime": "GREEN",
       "monthlyTrendScore": 8.5,
-      "weeklyTrendScore": 6.0,
-      "trendScore": 7.749999999999999,
-      "score": 7.697174085325647,
+      "weeklyTrendScore": 8.5,
+      "trendScore": 8.5,
+      "score": 7.809674085325648,
       "status": "GREEN",
       "verdict": "ADATTO AL PAC",
-      "pacAction": "Mantieni la rata ordinaria.",
+      "pacAction": "Vicino ai massimi: continua il PAC senza aumentare la rata per inseguire il prezzo.",
       "monthlyHistory": [
         {
           "date": "2016-12-31",
@@ -1151,7 +1151,7 @@
         }
       ],
       "historyStart": "2016-12-31",
-      "summary": "Costi 7.0/10 · diversificazione 9.7/10 · robustezza 6.2/10 · trend lungo 7.7/10."
+      "summary": "Costi 7.0/10 · diversificazione 9.7/10 · robustezza 6.2/10 · trend lungo 8.5/10."
     },
     {
       "ticker": "VWRL.L",
@@ -1167,34 +1167,34 @@
       "distribution": "Distribuzione",
       "currentPrice": 138.02999877929688,
       "priceAsOf": "2026-12-24T00:00:00",
-      "return1y": 13.487332727753687,
-      "return3y": 15.852628582767814,
+      "return1y": 13.487346965505488,
+      "return3y": 15.852631906523484,
       "return5y": 10.441135454986728,
-      "return10y": 11.177530014108816,
-      "drawdown": -24.9848211114571,
+      "return10y": 11.177528241257818,
+      "drawdown": -24.98481242798497,
       "currentDrawdown": -2.5844912861697877,
-      "volatility": 13.665638160130678,
+      "volatility": 13.665643873388317,
       "monthlyRegime": "GREEN",
-      "weeklyRegime": "YELLOW",
+      "weeklyRegime": "GREEN",
       "monthlyTrendScore": 8.5,
-      "weeklyTrendScore": 6.0,
-      "trendScore": 7.749999999999999,
-      "score": 7.632066412556141,
+      "weeklyTrendScore": 8.5,
+      "trendScore": 8.5,
+      "score": 7.744566443714895,
       "status": "GREEN",
       "verdict": "ADATTO AL PAC",
-      "pacAction": "Mantieni la rata ordinaria.",
+      "pacAction": "Vicino ai massimi: continua il PAC senza aumentare la rata per inseguire il prezzo.",
       "monthlyHistory": [
         {
           "date": "2016-12-31",
-          "price": 47.669518
+          "price": 47.669521
         },
         {
           "date": "2017-01-31",
-          "price": 47.652775
+          "price": 47.652802
         },
         {
           "date": "2017-02-28",
-          "price": 49.761581
+          "price": 49.761574
         },
         {
           "date": "2017-03-31",
@@ -1202,55 +1202,55 @@
         },
         {
           "date": "2017-04-30",
-          "price": 49.156891
+          "price": 49.156872
         },
         {
           "date": "2017-05-31",
-          "price": 50.25375
+          "price": 50.253738
         },
         {
           "date": "2017-06-30",
-          "price": 50.15559
+          "price": 50.155598
         },
         {
           "date": "2017-07-31",
-          "price": 50.862495
+          "price": 50.862499
         },
         {
           "date": "2017-08-31",
-          "price": 52.174694
+          "price": 52.174686
         },
         {
           "date": "2017-09-30",
-          "price": 51.083122
+          "price": 51.083107
         },
         {
           "date": "2017-10-31",
-          "price": 52.749893
+          "price": 52.749897
         },
         {
           "date": "2017-11-30",
-          "price": 52.81366
+          "price": 52.813671
         },
         {
           "date": "2017-12-31",
-          "price": 53.969147
+          "price": 53.969143
         },
         {
           "date": "2018-01-31",
-          "price": 53.909397
+          "price": 53.909389
         },
         {
           "date": "2018-02-28",
-          "price": 53.576519
+          "price": 53.576523
         },
         {
           "date": "2018-03-31",
-          "price": 51.147682
+          "price": 51.147697
         },
         {
           "date": "2018-04-30",
-          "price": 52.994289
+          "price": 52.994286
         },
         {
           "date": "2018-05-31",
@@ -1258,95 +1258,95 @@
         },
         {
           "date": "2018-06-30",
-          "price": 54.870026
+          "price": 54.870037
         },
         {
           "date": "2018-07-31",
-          "price": 56.669182
+          "price": 56.669186
         },
         {
           "date": "2018-08-31",
-          "price": 57.433163
+          "price": 57.43317
         },
         {
           "date": "2018-09-30",
-          "price": 57.635174
+          "price": 57.635201
         },
         {
           "date": "2018-10-31",
-          "price": 54.442619
+          "price": 54.442631
         },
         {
           "date": "2018-11-30",
-          "price": 54.958809
+          "price": 54.958813
         },
         {
           "date": "2018-12-31",
-          "price": 51.433086
+          "price": 51.433083
         },
         {
           "date": "2019-01-31",
-          "price": 53.746998
+          "price": 53.746986
         },
         {
           "date": "2019-02-28",
-          "price": 54.570587
+          "price": 54.57058
         },
         {
           "date": "2019-03-31",
-          "price": 56.328167
+          "price": 56.328159
         },
         {
           "date": "2019-04-30",
-          "price": 58.062027
+          "price": 58.062016
         },
         {
           "date": "2019-05-31",
-          "price": 56.796661
+          "price": 56.796669
         },
         {
           "date": "2019-06-30",
-          "price": 59.780201
+          "price": 59.780209
         },
         {
           "date": "2019-07-31",
-          "price": 62.819714
+          "price": 62.819736
         },
         {
           "date": "2019-08-31",
-          "price": 60.896317
+          "price": 60.89632
         },
         {
           "date": "2019-09-30",
-          "price": 61.955212
+          "price": 61.955177
         },
         {
           "date": "2019-10-31",
-          "price": 60.292835
+          "price": 60.292824
         },
         {
           "date": "2019-11-30",
-          "price": 62.061584
+          "price": 62.061581
         },
         {
           "date": "2019-12-31",
-          "price": 62.764713
+          "price": 62.764721
         },
         {
           "date": "2020-01-31",
-          "price": 62.159847
+          "price": 62.159813
         },
         {
           "date": "2020-02-29",
-          "price": 58.330441
+          "price": 58.330437
         },
         {
           "date": "2020-03-31",
-          "price": 53.097443
+          "price": 53.097446
         },
         {
           "date": "2020-04-30",
-          "price": 57.221085
+          "price": 57.221081
         },
         {
           "date": "2020-05-31",
@@ -1358,11 +1358,11 @@
         },
         {
           "date": "2020-07-31",
-          "price": 61.924248
+          "price": 61.924244
         },
         {
           "date": "2020-08-31",
-          "price": 65.064034
+          "price": 65.064026
         },
         {
           "date": "2020-09-30",
@@ -1370,11 +1370,11 @@
         },
         {
           "date": "2020-10-31",
-          "price": 63.29731
+          "price": 63.297314
         },
         {
           "date": "2020-11-30",
-          "price": 68.642052
+          "price": 68.642059
         },
         {
           "date": "2020-12-31",
@@ -1382,31 +1382,31 @@
         },
         {
           "date": "2021-01-31",
-          "price": 70.149529
+          "price": 70.149544
         },
         {
           "date": "2021-02-28",
-          "price": 70.507225
+          "price": 70.50724
         },
         {
           "date": "2021-03-31",
-          "price": 73.268471
+          "price": 73.268494
         },
         {
           "date": "2021-04-30",
-          "price": 76.06588
+          "price": 76.065895
         },
         {
           "date": "2021-05-31",
-          "price": 75.411949
+          "price": 75.411942
         },
         {
           "date": "2021-06-30",
-          "price": 78.204567
+          "price": 78.204582
         },
         {
           "date": "2021-07-31",
-          "price": 78.359741
+          "price": 78.359726
         },
         {
           "date": "2021-08-31",
@@ -1414,15 +1414,15 @@
         },
         {
           "date": "2021-09-30",
-          "price": 79.644341
+          "price": 79.644333
         },
         {
           "date": "2021-10-31",
-          "price": 81.797379
+          "price": 81.797371
         },
         {
           "date": "2021-11-30",
-          "price": 82.832657
+          "price": 82.832672
         },
         {
           "date": "2021-12-31",
@@ -1434,27 +1434,27 @@
         },
         {
           "date": "2022-02-28",
-          "price": 78.872681
+          "price": 78.87265
         },
         {
           "date": "2022-03-31",
-          "price": 82.708183
+          "price": 82.708199
         },
         {
           "date": "2022-04-30",
-          "price": 80.319267
+          "price": 80.319283
         },
         {
           "date": "2022-05-31",
-          "price": 78.751259
+          "price": 78.751266
         },
         {
           "date": "2022-06-30",
-          "price": 74.920036
+          "price": 74.920021
         },
         {
           "date": "2022-07-31",
-          "price": 79.561249
+          "price": 79.561256
         },
         {
           "date": "2022-08-31",
@@ -1462,7 +1462,7 @@
         },
         {
           "date": "2022-09-30",
-          "price": 77.30471
+          "price": 77.304695
         },
         {
           "date": "2022-10-31",
@@ -1470,39 +1470,39 @@
         },
         {
           "date": "2022-11-30",
-          "price": 79.693001
+          "price": 79.693008
         },
         {
           "date": "2022-12-31",
-          "price": 77.351791
+          "price": 77.351814
         },
         {
           "date": "2023-01-31",
-          "price": 80.724731
+          "price": 80.724716
         },
         {
           "date": "2023-02-28",
-          "price": 80.189949
+          "price": 80.189926
         },
         {
           "date": "2023-03-31",
-          "price": 80.570404
+          "price": 80.570396
         },
         {
           "date": "2023-04-30",
-          "price": 80.485611
+          "price": 80.485603
         },
         {
           "date": "2023-05-31",
-          "price": 80.64576
+          "price": 80.645775
         },
         {
           "date": "2023-06-30",
-          "price": 83.45903
+          "price": 83.459015
         },
         {
           "date": "2023-07-31",
-          "price": 85.450218
+          "price": 85.450211
         },
         {
           "date": "2023-08-31",
@@ -1510,11 +1510,11 @@
         },
         {
           "date": "2023-09-30",
-          "price": 84.301094
+          "price": 84.301079
         },
         {
           "date": "2023-10-31",
-          "price": 81.825287
+          "price": 81.825294
         },
         {
           "date": "2023-11-30",
@@ -1522,11 +1522,11 @@
         },
         {
           "date": "2023-12-31",
-          "price": 89.430046
+          "price": 89.430023
         },
         {
           "date": "2024-01-31",
-          "price": 90.414238
+          "price": 90.414253
         },
         {
           "date": "2024-02-29",
@@ -1534,15 +1534,15 @@
         },
         {
           "date": "2024-03-31",
-          "price": 97.2854
+          "price": 97.285393
         },
         {
           "date": "2024-04-30",
-          "price": 95.512199
+          "price": 95.512215
         },
         {
           "date": "2024-05-31",
-          "price": 96.394012
+          "price": 96.39402
         },
         {
           "date": "2024-06-30",
@@ -1550,19 +1550,19 @@
         },
         {
           "date": "2024-07-31",
-          "price": 100.182137
+          "price": 100.182121
         },
         {
           "date": "2024-08-31",
-          "price": 99.695168
+          "price": 99.695183
         },
         {
           "date": "2024-09-30",
-          "price": 100.197624
+          "price": 100.197632
         },
         {
           "date": "2024-10-31",
-          "price": 102.539734
+          "price": 102.539742
         },
         {
           "date": "2024-11-30",
@@ -1574,43 +1574,43 @@
         },
         {
           "date": "2025-01-31",
-          "price": 111.756371
+          "price": 111.756386
         },
         {
           "date": "2025-02-28",
-          "price": 107.853493
+          "price": 107.8535
         },
         {
           "date": "2025-03-31",
-          "price": 101.348564
+          "price": 101.348549
         },
         {
           "date": "2025-04-30",
-          "price": 98.981407
+          "price": 98.981422
         },
         {
           "date": "2025-05-31",
-          "price": 104.256348
+          "price": 104.25634
         },
         {
           "date": "2025-06-30",
-          "price": 107.069717
+          "price": 107.06971
         },
         {
           "date": "2025-07-31",
-          "price": 113.07682
+          "price": 113.076828
         },
         {
           "date": "2025-08-31",
-          "price": 112.92984
+          "price": 112.929832
         },
         {
           "date": "2025-09-30",
-          "price": 117.171158
+          "price": 117.171165
         },
         {
           "date": "2025-10-31",
-          "price": 122.958466
+          "price": 122.958473
         },
         {
           "date": "2025-11-30",
@@ -1626,7 +1626,7 @@
         },
         {
           "date": "2026-02-28",
-          "price": 126.634079
+          "price": 126.634071
         },
         {
           "date": "2026-03-31",
@@ -1634,11 +1634,11 @@
         },
         {
           "date": "2026-04-30",
-          "price": 127.944298
+          "price": 127.94429
         },
         {
           "date": "2026-05-31",
-          "price": 136.011246
+          "price": 136.011261
         },
         {
           "date": "2026-06-30",
@@ -1646,7 +1646,7 @@
         },
         {
           "date": "2026-07-31",
-          "price": 133.95282
+          "price": 133.952805
         },
         {
           "date": "2026-08-31",
@@ -1666,7 +1666,7 @@
         }
       ],
       "historyStart": "2016-12-31",
-      "summary": "Costi 6.7/10 · diversificazione 9.7/10 · robustezza 6.2/10 · trend lungo 7.7/10."
+      "summary": "Costi 6.7/10 · diversificazione 9.7/10 · robustezza 6.2/10 · trend lungo 8.5/10."
     },
     {
       "ticker": "VWCE.DE",
@@ -1690,14 +1690,14 @@
       "currentDrawdown": -1.843741065484783,
       "volatility": 13.97697273465007,
       "monthlyRegime": "GREEN",
-      "weeklyRegime": "YELLOW",
+      "weeklyRegime": "GREEN",
       "monthlyTrendScore": 8.5,
-      "weeklyTrendScore": 6.0,
-      "trendScore": 7.749999999999999,
-      "score": 7.588335745677433,
+      "weeklyTrendScore": 8.5,
+      "trendScore": 8.5,
+      "score": 7.700835745677434,
       "status": "GREEN",
       "verdict": "ADATTO AL PAC",
-      "pacAction": "Mantieni la rata ordinaria.",
+      "pacAction": "Vicino ai massimi: continua il PAC senza aumentare la rata per inseguire il prezzo.",
       "monthlyHistory": [
         {
           "date": "2019-07-31",
@@ -2057,7 +2057,7 @@
         }
       ],
       "historyStart": "2019-07-31",
-      "summary": "Costi 6.7/10 · diversificazione 9.7/10 · robustezza 6.0/10 · trend lungo 7.7/10."
+      "summary": "Costi 6.7/10 · diversificazione 9.7/10 · robustezza 6.0/10 · trend lungo 8.5/10."
     },
     {
       "ticker": "CSPX.L",
@@ -2081,11 +2081,11 @@
       "currentDrawdown": -5.44371144086131,
       "volatility": 14.676234890181366,
       "monthlyRegime": "GREEN",
-      "weeklyRegime": "YELLOW",
+      "weeklyRegime": "GREEN",
       "monthlyTrendScore": 8.5,
-      "weeklyTrendScore": 4.5,
-      "trendScore": 7.299999999999999,
-      "score": 7.393267849720091,
+      "weeklyTrendScore": 8.5,
+      "trendScore": 8.5,
+      "score": 7.573267849720091,
       "status": "GREEN",
       "verdict": "ADATTO AL PAC",
       "pacAction": "Mantieni la rata ordinaria.",
@@ -2572,7 +2572,7 @@
         }
       ],
       "historyStart": "2016-12-31",
-      "summary": "Costi 8.9/10 · diversificazione 7.3/10 · robustezza 6.0/10 · trend lungo 7.3/10."
+      "summary": "Costi 8.9/10 · diversificazione 7.3/10 · robustezza 6.0/10 · trend lungo 8.5/10."
     },
     {
       "ticker": "VUAA.L",
@@ -2596,11 +2596,11 @@
       "currentDrawdown": -5.457420717557326,
       "volatility": 14.61922309523542,
       "monthlyRegime": "GREEN",
-      "weeklyRegime": "YELLOW",
+      "weeklyRegime": "GREEN",
       "monthlyTrendScore": 8.5,
-      "weeklyTrendScore": 4.5,
-      "trendScore": 7.299999999999999,
-      "score": 7.381618781950071,
+      "weeklyTrendScore": 8.5,
+      "trendScore": 8.5,
+      "score": 7.561618781950072,
       "status": "GREEN",
       "verdict": "ADATTO AL PAC",
       "pacAction": "Mantieni la rata ordinaria.",
@@ -2971,7 +2971,522 @@
         }
       ],
       "historyStart": "2019-05-31",
-      "summary": "Costi 8.9/10 · diversificazione 7.3/10 · robustezza 6.0/10 · trend lungo 7.3/10."
+      "summary": "Costi 8.9/10 · diversificazione 7.3/10 · robustezza 6.0/10 · trend lungo 8.5/10."
+    },
+    {
+      "ticker": "IUSA.L",
+      "name": "iShares Core S&P 500 UCITS ETF Dist",
+      "category": "USA",
+      "role": "CRESCITA USA",
+      "isin": "IE0031442068",
+      "tvSymbol": "LSE:IUSA",
+      "exchange": "London Stock Exchange",
+      "quoteCurrency": "GBp",
+      "ter": 0.07,
+      "replication": "Fisica",
+      "distribution": "Distribuzione",
+      "currentPrice": 5760.625,
+      "priceAsOf": "2026-12-24T00:00:00",
+      "return1y": 13.163912696457004,
+      "return3y": 15.7712070258486,
+      "return5y": 10.543760427860294,
+      "return10y": 12.111017082477037,
+      "drawdown": -26.790614990914086,
+      "currentDrawdown": -21.964492261806456,
+      "volatility": 42.349223348057876,
+      "monthlyRegime": "GREEN",
+      "weeklyRegime": "YELLOW",
+      "monthlyTrendScore": 8.5,
+      "weeklyTrendScore": 6.0,
+      "trendScore": 7.749999999999999,
+      "score": 7.367437505636258,
+      "status": "GREEN",
+      "verdict": "ADATTO AL PAC",
+      "pacAction": "Ritracciamento ampio ma trend lungo ancora valido: non uscire per rumore di breve.",
+      "monthlyHistory": [
+        {
+          "date": "2016-12-31",
+          "price": 1819.596313
+        },
+        {
+          "date": "2017-01-31",
+          "price": 1793.130737
+        },
+        {
+          "date": "2017-02-28",
+          "price": 1897.11853
+        },
+        {
+          "date": "2017-03-31",
+          "price": 1878.577515
+        },
+        {
+          "date": "2017-04-30",
+          "price": 1832.88623
+        },
+        {
+          "date": "2017-05-31",
+          "price": 1859.102539
+        },
+        {
+          "date": "2017-06-30",
+          "price": 1855.678711
+        },
+        {
+          "date": "2017-07-31",
+          "price": 1866.040894
+        },
+        {
+          "date": "2017-08-31",
+          "price": 1910.485352
+        },
+        {
+          "date": "2017-09-30",
+          "price": 1864.500854
+        },
+        {
+          "date": "2017-10-31",
+          "price": 1930.296631
+        },
+        {
+          "date": "2017-11-30",
+          "price": 1950.896729
+        },
+        {
+          "date": "2017-12-31",
+          "price": 1983.310791
+        },
+        {
+          "date": "2018-01-31",
+          "price": 1982.936157
+        },
+        {
+          "date": "2018-02-28",
+          "price": 1979.440063
+        },
+        {
+          "date": "2018-03-31",
+          "price": 1863.6427
+        },
+        {
+          "date": "2018-04-30",
+          "price": 1935.19165
+        },
+        {
+          "date": "2018-05-31",
+          "price": 2038.19519
+        },
+        {
+          "date": "2018-06-30",
+          "price": 2062.751953
+        },
+        {
+          "date": "2018-07-31",
+          "price": 2136.422363
+        },
+        {
+          "date": "2018-08-31",
+          "price": 2226.323486
+        },
+        {
+          "date": "2018-09-30",
+          "price": 2224.65918
+        },
+        {
+          "date": "2018-10-31",
+          "price": 2118.651367
+        },
+        {
+          "date": "2018-11-30",
+          "price": 2138.25
+        },
+        {
+          "date": "2018-12-31",
+          "price": 1952.657837
+        },
+        {
+          "date": "2019-01-31",
+          "price": 2045.308472
+        },
+        {
+          "date": "2019-02-28",
+          "price": 2092.387451
+        },
+        {
+          "date": "2019-03-31",
+          "price": 2159.908447
+        },
+        {
+          "date": "2019-04-30",
+          "price": 2239.580566
+        },
+        {
+          "date": "2019-05-31",
+          "price": 2187.879883
+        },
+        {
+          "date": "2019-06-30",
+          "price": 2295.870117
+        },
+        {
+          "date": "2019-07-31",
+          "price": 2455.722412
+        },
+        {
+          "date": "2019-08-31",
+          "price": 2387.910156
+        },
+        {
+          "date": "2019-09-30",
+          "price": 2409.738037
+        },
+        {
+          "date": "2019-10-31",
+          "price": 2332.93042
+        },
+        {
+          "date": "2019-11-30",
+          "price": 2425.098877
+        },
+        {
+          "date": "2019-12-31",
+          "price": 2430.189697
+        },
+        {
+          "date": "2020-01-31",
+          "price": 2447.924805
+        },
+        {
+          "date": "2020-02-29",
+          "price": 2274.196777
+        },
+        {
+          "date": "2020-03-31",
+          "price": 2105.820557
+        },
+        {
+          "date": "2020-04-30",
+          "price": 2301.913574
+        },
+        {
+          "date": "2020-05-31",
+          "price": 2434.808105
+        },
+        {
+          "date": "2020-06-30",
+          "price": 2470.124756
+        },
+        {
+          "date": "2020-07-31",
+          "price": 2458.134277
+        },
+        {
+          "date": "2020-08-31",
+          "price": 2608.270264
+        },
+        {
+          "date": "2020-09-30",
+          "price": 2599.365234
+        },
+        {
+          "date": "2020-10-31",
+          "price": 2510.179688
+        },
+        {
+          "date": "2020-11-30",
+          "price": 2686.802246
+        },
+        {
+          "date": "2020-12-31",
+          "price": 2719.865234
+        },
+        {
+          "date": "2021-01-31",
+          "price": 2712.370361
+        },
+        {
+          "date": "2021-02-28",
+          "price": 2735.978271
+        },
+        {
+          "date": "2021-03-31",
+          "price": 2873.722656
+        },
+        {
+          "date": "2021-04-30",
+          "price": 3013.254883
+        },
+        {
+          "date": "2021-05-31",
+          "price": 2961.164062
+        },
+        {
+          "date": "2021-06-30",
+          "price": 3093.916016
+        },
+        {
+          "date": "2021-07-31",
+          "price": 3149.381104
+        },
+        {
+          "date": "2021-08-31",
+          "price": 3280.173096
+        },
+        {
+          "date": "2021-09-30",
+          "price": 3215.803711
+        },
+        {
+          "date": "2021-10-31",
+          "price": 3340.229004
+        },
+        {
+          "date": "2021-11-30",
+          "price": 3453.7854
+        },
+        {
+          "date": "2021-12-31",
+          "price": 3521.962891
+        },
+        {
+          "date": "2022-01-31",
+          "price": 3313.833008
+        },
+        {
+          "date": "2022-02-28",
+          "price": 3257.741211
+        },
+        {
+          "date": "2022-03-31",
+          "price": 3476.343018
+        },
+        {
+          "date": "2022-04-30",
+          "price": 3346.914307
+        },
+        {
+          "date": "2022-05-31",
+          "price": 3261.461182
+        },
+        {
+          "date": "2022-06-30",
+          "price": 3095.161377
+        },
+        {
+          "date": "2022-07-31",
+          "price": 3349.656494
+        },
+        {
+          "date": "2022-08-31",
+          "price": 3408.500488
+        },
+        {
+          "date": "2022-09-30",
+          "price": 3272.190186
+        },
+        {
+          "date": "2022-10-31",
+          "price": 3360.023438
+        },
+        {
+          "date": "2022-11-30",
+          "price": 3304.424561
+        },
+        {
+          "date": "2022-12-31",
+          "price": 3161.730713
+        },
+        {
+          "date": "2023-01-31",
+          "price": 3269.183105
+        },
+        {
+          "date": "2023-02-28",
+          "price": 3278.553955
+        },
+        {
+          "date": "2023-03-31",
+          "price": 3282.169922
+        },
+        {
+          "date": "2023-04-30",
+          "price": 3288.916992
+        },
+        {
+          "date": "2023-05-31",
+          "price": 3353.640625
+        },
+        {
+          "date": "2023-06-30",
+          "price": 3474.459961
+        },
+        {
+          "date": "2023-07-31",
+          "price": 3549.431885
+        },
+        {
+          "date": "2023-08-31",
+          "price": 3560.552734
+        },
+        {
+          "date": "2023-09-30",
+          "price": 3516.060059
+        },
+        {
+          "date": "2023-10-31",
+          "price": 3422.841064
+        },
+        {
+          "date": "2023-11-30",
+          "price": 3585.786133
+        },
+        {
+          "date": "2023-12-31",
+          "price": 3738.851318
+        },
+        {
+          "date": "2024-01-31",
+          "price": 3823.825195
+        },
+        {
+          "date": "2024-02-29",
+          "price": 4004.769531
+        },
+        {
+          "date": "2024-03-31",
+          "price": 4133.101074
+        },
+        {
+          "date": "2024-04-30",
+          "price": 4042.376709
+        },
+        {
+          "date": "2024-05-31",
+          "price": 4079.116943
+        },
+        {
+          "date": "2024-06-30",
+          "price": 4332.662109
+        },
+        {
+          "date": "2024-07-31",
+          "price": 4287.92334
+        },
+        {
+          "date": "2024-08-31",
+          "price": 4249.933105
+        },
+        {
+          "date": "2024-09-30",
+          "price": 4261.673828
+        },
+        {
+          "date": "2024-10-31",
+          "price": 4436.509277
+        },
+        {
+          "date": "2024-11-30",
+          "price": 4735.816895
+        },
+        {
+          "date": "2024-12-31",
+          "price": 4709.070801
+        },
+        {
+          "date": "2025-01-31",
+          "price": 4897.533203
+        },
+        {
+          "date": "2025-02-28",
+          "price": 4653.206543
+        },
+        {
+          "date": "2025-03-31",
+          "price": 4278.775879
+        },
+        {
+          "date": "2025-04-30",
+          "price": 4114.053223
+        },
+        {
+          "date": "2025-05-31",
+          "price": 4366.260742
+        },
+        {
+          "date": "2025-06-30",
+          "price": 4494.482422
+        },
+        {
+          "date": "2025-07-31",
+          "price": 4809.5625
+        },
+        {
+          "date": "2025-08-31",
+          "price": 4765.318359
+        },
+        {
+          "date": "2025-09-30",
+          "price": 4923.915039
+        },
+        {
+          "date": "2025-10-31",
+          "price": 5187.634277
+        },
+        {
+          "date": "2025-11-30",
+          "price": 5148.388672
+        },
+        {
+          "date": "2025-12-31",
+          "price": 5096.262695
+        },
+        {
+          "date": "2026-01-31",
+          "price": 5034.769043
+        },
+        {
+          "date": "2026-02-28",
+          "price": 5093.763184
+        },
+        {
+          "date": "2026-03-31",
+          "price": 4853.408203
+        },
+        {
+          "date": "2026-04-30",
+          "price": 5257.629883
+        },
+        {
+          "date": "2026-05-31",
+          "price": 5613.10498
+        },
+        {
+          "date": "2026-06-30",
+          "price": 5615.22998
+        },
+        {
+          "date": "2026-07-31",
+          "price": 5500.735352
+        },
+        {
+          "date": "2026-08-31",
+          "price": 5706.975586
+        },
+        {
+          "date": "2026-09-30",
+          "price": 5785.848145
+        },
+        {
+          "date": "2026-10-31",
+          "price": 5648.351562
+        },
+        {
+          "date": "2026-11-30",
+          "price": 7308.308105
+        }
+      ],
+      "historyStart": "2016-12-31",
+      "summary": "Costi 8.9/10 · diversificazione 7.3/10 · robustezza 5.6/10 · trend lungo 7.7/10."
     },
     {
       "ticker": "EUNA.DE",
@@ -3445,521 +3960,6 @@
       "summary": "Costi 8.5/10 · diversificazione 9.0/10 · robustezza 4.2/10 · trend lungo 7.7/10."
     },
     {
-      "ticker": "IUSA.L",
-      "name": "iShares Core S&P 500 UCITS ETF Dist",
-      "category": "USA",
-      "role": "CRESCITA USA",
-      "isin": "IE0031442068",
-      "tvSymbol": "LSE:IUSA",
-      "exchange": "London Stock Exchange",
-      "quoteCurrency": "GBp",
-      "ter": 0.07,
-      "replication": "Fisica",
-      "distribution": "Distribuzione",
-      "currentPrice": 5760.625,
-      "priceAsOf": "2026-12-24T00:00:00",
-      "return1y": 13.163912696457004,
-      "return3y": 15.77120448450211,
-      "return5y": 10.54375733593902,
-      "return10y": 12.111015592342977,
-      "drawdown": -26.790614990914086,
-      "currentDrawdown": -21.964492261806456,
-      "volatility": 42.34922324379581,
-      "monthlyRegime": "GREEN",
-      "weeklyRegime": "YELLOW",
-      "monthlyTrendScore": 8.5,
-      "weeklyTrendScore": 4.5,
-      "trendScore": 7.299999999999999,
-      "score": 7.299937351514113,
-      "status": "GREEN",
-      "verdict": "ADATTO AL PAC",
-      "pacAction": "Ritracciamento ampio ma trend lungo ancora valido: non uscire per rumore di breve.",
-      "monthlyHistory": [
-        {
-          "date": "2016-12-31",
-          "price": 1819.596069
-        },
-        {
-          "date": "2017-01-31",
-          "price": 1793.131104
-        },
-        {
-          "date": "2017-02-28",
-          "price": 1897.119019
-        },
-        {
-          "date": "2017-03-31",
-          "price": 1878.577759
-        },
-        {
-          "date": "2017-04-30",
-          "price": 1832.887085
-        },
-        {
-          "date": "2017-05-31",
-          "price": 1859.103149
-        },
-        {
-          "date": "2017-06-30",
-          "price": 1855.678955
-        },
-        {
-          "date": "2017-07-31",
-          "price": 1866.041016
-        },
-        {
-          "date": "2017-08-31",
-          "price": 1910.485596
-        },
-        {
-          "date": "2017-09-30",
-          "price": 1864.500854
-        },
-        {
-          "date": "2017-10-31",
-          "price": 1930.296753
-        },
-        {
-          "date": "2017-11-30",
-          "price": 1950.896973
-        },
-        {
-          "date": "2017-12-31",
-          "price": 1983.310303
-        },
-        {
-          "date": "2018-01-31",
-          "price": 1982.935669
-        },
-        {
-          "date": "2018-02-28",
-          "price": 1979.439697
-        },
-        {
-          "date": "2018-03-31",
-          "price": 1863.6427
-        },
-        {
-          "date": "2018-04-30",
-          "price": 1935.191162
-        },
-        {
-          "date": "2018-05-31",
-          "price": 2038.195312
-        },
-        {
-          "date": "2018-06-30",
-          "price": 2062.751709
-        },
-        {
-          "date": "2018-07-31",
-          "price": 2136.422119
-        },
-        {
-          "date": "2018-08-31",
-          "price": 2226.32373
-        },
-        {
-          "date": "2018-09-30",
-          "price": 2224.65918
-        },
-        {
-          "date": "2018-10-31",
-          "price": 2118.651367
-        },
-        {
-          "date": "2018-11-30",
-          "price": 2138.250244
-        },
-        {
-          "date": "2018-12-31",
-          "price": 1952.657715
-        },
-        {
-          "date": "2019-01-31",
-          "price": 2045.308838
-        },
-        {
-          "date": "2019-02-28",
-          "price": 2092.386719
-        },
-        {
-          "date": "2019-03-31",
-          "price": 2159.908203
-        },
-        {
-          "date": "2019-04-30",
-          "price": 2239.580811
-        },
-        {
-          "date": "2019-05-31",
-          "price": 2187.880127
-        },
-        {
-          "date": "2019-06-30",
-          "price": 2295.870117
-        },
-        {
-          "date": "2019-07-31",
-          "price": 2455.722656
-        },
-        {
-          "date": "2019-08-31",
-          "price": 2387.910156
-        },
-        {
-          "date": "2019-09-30",
-          "price": 2409.738037
-        },
-        {
-          "date": "2019-10-31",
-          "price": 2332.930664
-        },
-        {
-          "date": "2019-11-30",
-          "price": 2425.098145
-        },
-        {
-          "date": "2019-12-31",
-          "price": 2430.189697
-        },
-        {
-          "date": "2020-01-31",
-          "price": 2447.924561
-        },
-        {
-          "date": "2020-02-29",
-          "price": 2274.196533
-        },
-        {
-          "date": "2020-03-31",
-          "price": 2105.820312
-        },
-        {
-          "date": "2020-04-30",
-          "price": 2301.913574
-        },
-        {
-          "date": "2020-05-31",
-          "price": 2434.808594
-        },
-        {
-          "date": "2020-06-30",
-          "price": 2470.125
-        },
-        {
-          "date": "2020-07-31",
-          "price": 2458.133789
-        },
-        {
-          "date": "2020-08-31",
-          "price": 2608.27002
-        },
-        {
-          "date": "2020-09-30",
-          "price": 2599.365234
-        },
-        {
-          "date": "2020-10-31",
-          "price": 2510.179688
-        },
-        {
-          "date": "2020-11-30",
-          "price": 2686.802002
-        },
-        {
-          "date": "2020-12-31",
-          "price": 2719.86499
-        },
-        {
-          "date": "2021-01-31",
-          "price": 2712.369873
-        },
-        {
-          "date": "2021-02-28",
-          "price": 2735.978516
-        },
-        {
-          "date": "2021-03-31",
-          "price": 2873.722412
-        },
-        {
-          "date": "2021-04-30",
-          "price": 3013.254395
-        },
-        {
-          "date": "2021-05-31",
-          "price": 2961.164062
-        },
-        {
-          "date": "2021-06-30",
-          "price": 3093.916016
-        },
-        {
-          "date": "2021-07-31",
-          "price": 3149.381104
-        },
-        {
-          "date": "2021-08-31",
-          "price": 3280.17334
-        },
-        {
-          "date": "2021-09-30",
-          "price": 3215.803955
-        },
-        {
-          "date": "2021-10-31",
-          "price": 3340.229004
-        },
-        {
-          "date": "2021-11-30",
-          "price": 3453.785156
-        },
-        {
-          "date": "2021-12-31",
-          "price": 3521.963135
-        },
-        {
-          "date": "2022-01-31",
-          "price": 3313.833252
-        },
-        {
-          "date": "2022-02-28",
-          "price": 3257.740479
-        },
-        {
-          "date": "2022-03-31",
-          "price": 3476.342529
-        },
-        {
-          "date": "2022-04-30",
-          "price": 3346.914062
-        },
-        {
-          "date": "2022-05-31",
-          "price": 3261.460938
-        },
-        {
-          "date": "2022-06-30",
-          "price": 3095.161621
-        },
-        {
-          "date": "2022-07-31",
-          "price": 3349.656494
-        },
-        {
-          "date": "2022-08-31",
-          "price": 3408.500977
-        },
-        {
-          "date": "2022-09-30",
-          "price": 3272.190186
-        },
-        {
-          "date": "2022-10-31",
-          "price": 3360.023193
-        },
-        {
-          "date": "2022-11-30",
-          "price": 3304.424805
-        },
-        {
-          "date": "2022-12-31",
-          "price": 3161.730469
-        },
-        {
-          "date": "2023-01-31",
-          "price": 3269.183105
-        },
-        {
-          "date": "2023-02-28",
-          "price": 3278.554199
-        },
-        {
-          "date": "2023-03-31",
-          "price": 3282.169922
-        },
-        {
-          "date": "2023-04-30",
-          "price": 3288.917236
-        },
-        {
-          "date": "2023-05-31",
-          "price": 3353.640381
-        },
-        {
-          "date": "2023-06-30",
-          "price": 3474.460205
-        },
-        {
-          "date": "2023-07-31",
-          "price": 3549.431885
-        },
-        {
-          "date": "2023-08-31",
-          "price": 3560.552734
-        },
-        {
-          "date": "2023-09-30",
-          "price": 3516.059814
-        },
-        {
-          "date": "2023-10-31",
-          "price": 3422.841064
-        },
-        {
-          "date": "2023-11-30",
-          "price": 3585.785645
-        },
-        {
-          "date": "2023-12-31",
-          "price": 3738.851562
-        },
-        {
-          "date": "2024-01-31",
-          "price": 3823.825195
-        },
-        {
-          "date": "2024-02-29",
-          "price": 4004.769531
-        },
-        {
-          "date": "2024-03-31",
-          "price": 4133.100586
-        },
-        {
-          "date": "2024-04-30",
-          "price": 4042.376709
-        },
-        {
-          "date": "2024-05-31",
-          "price": 4079.116943
-        },
-        {
-          "date": "2024-06-30",
-          "price": 4332.662109
-        },
-        {
-          "date": "2024-07-31",
-          "price": 4287.92334
-        },
-        {
-          "date": "2024-08-31",
-          "price": 4249.933105
-        },
-        {
-          "date": "2024-09-30",
-          "price": 4261.674316
-        },
-        {
-          "date": "2024-10-31",
-          "price": 4436.509277
-        },
-        {
-          "date": "2024-11-30",
-          "price": 4735.816895
-        },
-        {
-          "date": "2024-12-31",
-          "price": 4709.070801
-        },
-        {
-          "date": "2025-01-31",
-          "price": 4897.533203
-        },
-        {
-          "date": "2025-02-28",
-          "price": 4653.206543
-        },
-        {
-          "date": "2025-03-31",
-          "price": 4278.775879
-        },
-        {
-          "date": "2025-04-30",
-          "price": 4114.053223
-        },
-        {
-          "date": "2025-05-31",
-          "price": 4366.260742
-        },
-        {
-          "date": "2025-06-30",
-          "price": 4494.482422
-        },
-        {
-          "date": "2025-07-31",
-          "price": 4809.5625
-        },
-        {
-          "date": "2025-08-31",
-          "price": 4765.318848
-        },
-        {
-          "date": "2025-09-30",
-          "price": 4923.915039
-        },
-        {
-          "date": "2025-10-31",
-          "price": 5187.634277
-        },
-        {
-          "date": "2025-11-30",
-          "price": 5148.38916
-        },
-        {
-          "date": "2025-12-31",
-          "price": 5096.262695
-        },
-        {
-          "date": "2026-01-31",
-          "price": 5034.769043
-        },
-        {
-          "date": "2026-02-28",
-          "price": 5093.763184
-        },
-        {
-          "date": "2026-03-31",
-          "price": 4853.408203
-        },
-        {
-          "date": "2026-04-30",
-          "price": 5257.629883
-        },
-        {
-          "date": "2026-05-31",
-          "price": 5613.10498
-        },
-        {
-          "date": "2026-06-30",
-          "price": 5615.22998
-        },
-        {
-          "date": "2026-07-31",
-          "price": 5500.735352
-        },
-        {
-          "date": "2026-08-31",
-          "price": 5706.975586
-        },
-        {
-          "date": "2026-09-30",
-          "price": 5785.848145
-        },
-        {
-          "date": "2026-10-31",
-          "price": 5648.351562
-        },
-        {
-          "date": "2026-11-30",
-          "price": 7308.308105
-        }
-      ],
-      "historyStart": "2016-12-31",
-      "summary": "Costi 8.9/10 · diversificazione 7.3/10 · robustezza 5.6/10 · trend lungo 7.3/10."
-    },
-    {
       "ticker": "MEUD.L",
       "name": "Amundi STOXX Europe 600 UCITS ETF",
       "category": "Europa",
@@ -3981,13 +3981,13 @@
       "currentDrawdown": -14.47195315804467,
       "volatility": 29.445026441105078,
       "monthlyRegime": "GREEN",
-      "weeklyRegime": "YELLOW",
+      "weeklyRegime": "GREEN",
       "monthlyTrendScore": 8.5,
-      "weeklyTrendScore": 6.0,
-      "trendScore": 7.749999999999999,
-      "score": 7.196818514446981,
-      "status": "YELLOW",
-      "verdict": "MANTENERE / OSSERVARE",
+      "weeklyTrendScore": 8.5,
+      "trendScore": 8.5,
+      "score": 7.309318514446982,
+      "status": "GREEN",
+      "verdict": "ADATTO AL PAC",
       "pacAction": "Mantieni la rata ordinaria.",
       "monthlyHistory": [
         {
@@ -4128,7 +4128,7 @@
         }
       ],
       "historyStart": "2024-02-29",
-      "summary": "Costi 8.9/10 · diversificazione 8.2/10 · robustezza 4.1/10 · trend lungo 7.7/10."
+      "summary": "Costi 8.9/10 · diversificazione 8.2/10 · robustezza 4.1/10 · trend lungo 8.5/10."
     },
     {
       "ticker": "EXSA.DE",
@@ -4145,81 +4145,81 @@
       "currentPrice": 65.0999984741211,
       "priceAsOf": "2026-12-23T00:00:00",
       "return1y": 14.778825313714306,
-      "return3y": 14.311657034857284,
+      "return3y": 14.311660380583756,
       "return5y": 9.30281842575129,
-      "return10y": 9.143590237831845,
-      "drawdown": -35.699624794411186,
+      "return10y": 9.143587936610786,
+      "drawdown": -35.699645366737165,
       "currentDrawdown": -0.8369279343176106,
-      "volatility": 13.913133837790475,
+      "volatility": 13.913131490402764,
       "monthlyRegime": "GREEN",
-      "weeklyRegime": "YELLOW",
+      "weeklyRegime": "GREEN",
       "monthlyTrendScore": 8.5,
-      "weeklyTrendScore": 6.0,
-      "trendScore": 7.749999999999999,
-      "score": 7.191533451248252,
-      "status": "YELLOW",
-      "verdict": "MANTENERE / OSSERVARE",
-      "pacAction": "Mantieni la rata ordinaria.",
+      "weeklyTrendScore": 8.5,
+      "trendScore": 8.5,
+      "score": 7.304033326573947,
+      "status": "GREEN",
+      "verdict": "ADATTO AL PAC",
+      "pacAction": "Vicino ai massimi: continua il PAC senza aumentare la rata per inseguire il prezzo.",
       "monthlyHistory": [
         {
           "date": "2016-12-31",
-          "price": 27.263287
+          "price": 27.26329
         },
         {
           "date": "2017-01-31",
-          "price": 27.097273
+          "price": 27.097277
         },
         {
           "date": "2017-02-28",
-          "price": 27.897137
+          "price": 27.897148
         },
         {
           "date": "2017-03-31",
-          "price": 28.931589
+          "price": 28.931595
         },
         {
           "date": "2017-04-30",
-          "price": 29.460949
+          "price": 29.460943
         },
         {
           "date": "2017-05-31",
-          "price": 29.957949
+          "price": 29.957943
         },
         {
           "date": "2017-06-30",
-          "price": 29.197088
+          "price": 29.197092
         },
         {
           "date": "2017-07-31",
-          "price": 29.135166
+          "price": 29.13516
         },
         {
           "date": "2017-08-31",
-          "price": 28.926178
+          "price": 28.92617
         },
         {
           "date": "2017-09-30",
-          "price": 29.999863
+          "price": 29.999857
         },
         {
           "date": "2017-10-31",
-          "price": 30.439648
+          "price": 30.439638
         },
         {
           "date": "2017-11-30",
-          "price": 29.921328
+          "price": 29.921322
         },
         {
           "date": "2017-12-31",
-          "price": 30.171164
+          "price": 30.171162
         },
         {
           "date": "2018-01-31",
-          "price": 30.680021
+          "price": 30.680027
         },
         {
           "date": "2018-02-28",
-          "price": 29.460707
+          "price": 29.460701
         },
         {
           "date": "2018-03-31",
@@ -4227,43 +4227,43 @@
         },
         {
           "date": "2018-04-30",
-          "price": 30.182823
+          "price": 30.182816
         },
         {
           "date": "2018-05-31",
-          "price": 30.265684
+          "price": 30.265692
         },
         {
           "date": "2018-06-30",
-          "price": 30.101665
+          "price": 30.101662
         },
         {
           "date": "2018-07-31",
-          "price": 31.079376
+          "price": 31.079374
         },
         {
           "date": "2018-08-31",
-          "price": 30.385004
+          "price": 30.385006
         },
         {
           "date": "2018-09-30",
-          "price": 30.487331
+          "price": 30.487326
         },
         {
           "date": "2018-10-31",
-          "price": 28.774113
+          "price": 28.774111
         },
         {
           "date": "2018-11-30",
-          "price": 28.508064
+          "price": 28.508051
         },
         {
           "date": "2018-12-31",
-          "price": 26.856333
+          "price": 26.856331
         },
         {
           "date": "2019-01-31",
-          "price": 28.646208
+          "price": 28.64621
         },
         {
           "date": "2019-02-28",
@@ -4271,43 +4271,43 @@
         },
         {
           "date": "2019-03-31",
-          "price": 30.473553
+          "price": 30.473549
         },
         {
           "date": "2019-04-30",
-          "price": 31.639515
+          "price": 31.639513
         },
         {
           "date": "2019-05-31",
-          "price": 30.1201
+          "price": 30.120106
         },
         {
           "date": "2019-06-30",
-          "price": 31.491314
+          "price": 31.491318
         },
         {
           "date": "2019-07-31",
-          "price": 31.540668
+          "price": 31.540667
         },
         {
           "date": "2019-08-31",
-          "price": 31.154074
+          "price": 31.154076
         },
         {
           "date": "2019-09-30",
-          "price": 32.248249
+          "price": 32.248238
         },
         {
           "date": "2019-10-31",
-          "price": 32.609875
+          "price": 32.609867
         },
         {
           "date": "2019-11-30",
-          "price": 33.524368
+          "price": 33.524361
         },
         {
           "date": "2019-12-31",
-          "price": 34.487419
+          "price": 34.487415
         },
         {
           "date": "2020-01-31",
@@ -4315,31 +4315,31 @@
         },
         {
           "date": "2020-02-29",
-          "price": 31.117603
+          "price": 31.117596
         },
         {
           "date": "2020-03-31",
-          "price": 26.564373
+          "price": 26.564371
         },
         {
           "date": "2020-04-30",
-          "price": 28.248203
+          "price": 28.248209
         },
         {
           "date": "2020-05-31",
-          "price": 29.207413
+          "price": 29.207415
         },
         {
           "date": "2020-06-30",
-          "price": 30.073614
+          "price": 30.07361
         },
         {
           "date": "2020-07-31",
-          "price": 29.80751
+          "price": 29.807505
         },
         {
           "date": "2020-08-31",
-          "price": 30.740971
+          "price": 30.740982
         },
         {
           "date": "2020-09-30",
@@ -4347,31 +4347,31 @@
         },
         {
           "date": "2020-10-31",
-          "price": 28.765327
+          "price": 28.765335
         },
         {
           "date": "2020-11-30",
-          "price": 32.725349
+          "price": 32.725342
         },
         {
           "date": "2020-12-31",
-          "price": 33.86544
+          "price": 33.865425
         },
         {
           "date": "2021-01-31",
-          "price": 33.289864
+          "price": 33.289867
         },
         {
           "date": "2021-02-28",
-          "price": 34.172417
+          "price": 34.172405
         },
         {
           "date": "2021-03-31",
-          "price": 36.384884
+          "price": 36.384888
         },
         {
           "date": "2021-04-30",
-          "price": 37.145317
+          "price": 37.145309
         },
         {
           "date": "2021-05-31",
@@ -4391,11 +4391,11 @@
         },
         {
           "date": "2021-09-30",
-          "price": 39.04855
+          "price": 39.048565
         },
         {
           "date": "2021-10-31",
-          "price": 40.843796
+          "price": 40.843792
         },
         {
           "date": "2021-11-30",
@@ -4403,27 +4403,27 @@
         },
         {
           "date": "2021-12-31",
-          "price": 42.187138
+          "price": 42.187141
         },
         {
           "date": "2022-01-31",
-          "price": 40.493534
+          "price": 40.493542
         },
         {
           "date": "2022-02-28",
-          "price": 39.061844
+          "price": 39.06184
         },
         {
           "date": "2022-03-31",
-          "price": 39.556286
+          "price": 39.556293
         },
         {
           "date": "2022-04-30",
-          "price": 39.232594
+          "price": 39.232597
         },
         {
           "date": "2022-05-31",
-          "price": 38.939522
+          "price": 38.939526
         },
         {
           "date": "2022-06-30",
@@ -4431,55 +4431,55 @@
         },
         {
           "date": "2022-07-31",
-          "price": 38.614586
+          "price": 38.614582
         },
         {
           "date": "2022-08-31",
-          "price": 36.59132
+          "price": 36.591324
         },
         {
           "date": "2022-09-30",
-          "price": 34.227329
+          "price": 34.227314
         },
         {
           "date": "2022-10-31",
-          "price": 36.400055
+          "price": 36.400047
         },
         {
           "date": "2022-11-30",
-          "price": 38.957272
+          "price": 38.957275
         },
         {
           "date": "2022-12-31",
-          "price": 37.827103
+          "price": 37.827095
         },
         {
           "date": "2023-01-31",
-          "price": 40.233089
+          "price": 40.233093
         },
         {
           "date": "2023-02-28",
-          "price": 40.942326
+          "price": 40.942329
         },
         {
           "date": "2023-03-31",
-          "price": 40.783157
+          "price": 40.783161
         },
         {
           "date": "2023-04-30",
-          "price": 41.872753
+          "price": 41.872757
         },
         {
           "date": "2023-05-31",
-          "price": 40.760654
+          "price": 40.760643
         },
         {
           "date": "2023-06-30",
-          "price": 41.789337
+          "price": 41.789326
         },
         {
           "date": "2023-07-31",
-          "price": 42.690968
+          "price": 42.690964
         },
         {
           "date": "2023-08-31",
@@ -4487,7 +4487,7 @@
         },
         {
           "date": "2023-09-30",
-          "price": 40.882832
+          "price": 40.882828
         },
         {
           "date": "2023-10-31",
@@ -4495,19 +4495,19 @@
         },
         {
           "date": "2023-11-30",
-          "price": 42.050652
+          "price": 42.050644
         },
         {
           "date": "2023-12-31",
-          "price": 43.674095
+          "price": 43.674091
         },
         {
           "date": "2024-01-31",
-          "price": 44.320087
+          "price": 44.320091
         },
         {
           "date": "2024-02-29",
-          "price": 45.127594
+          "price": 45.127586
         },
         {
           "date": "2024-03-31",
@@ -4519,11 +4519,11 @@
         },
         {
           "date": "2024-05-31",
-          "price": 48.19677
+          "price": 48.196762
         },
         {
           "date": "2024-06-30",
-          "price": 47.62714
+          "price": 47.627144
         },
         {
           "date": "2024-07-31",
@@ -4531,7 +4531,7 @@
         },
         {
           "date": "2024-08-31",
-          "price": 49.05024
+          "price": 49.050243
         },
         {
           "date": "2024-09-30",
@@ -4547,7 +4547,7 @@
         },
         {
           "date": "2024-12-31",
-          "price": 47.388374
+          "price": 47.388378
         },
         {
           "date": "2025-01-31",
@@ -4555,19 +4555,19 @@
         },
         {
           "date": "2025-02-28",
-          "price": 52.419807
+          "price": 52.419804
         },
         {
           "date": "2025-03-31",
-          "price": 50.346962
+          "price": 50.346966
         },
         {
           "date": "2025-04-30",
-          "price": 50.099705
+          "price": 50.099697
         },
         {
           "date": "2025-05-31",
-          "price": 52.619907
+          "price": 52.619911
         },
         {
           "date": "2025-06-30",
@@ -4579,15 +4579,15 @@
         },
         {
           "date": "2025-08-31",
-          "price": 52.926514
+          "price": 52.926517
         },
         {
           "date": "2025-09-30",
-          "price": 53.680676
+          "price": 53.680672
         },
         {
           "date": "2025-10-31",
-          "price": 55.127563
+          "price": 55.127567
         },
         {
           "date": "2025-11-30",
@@ -4607,15 +4607,15 @@
         },
         {
           "date": "2026-03-31",
-          "price": 56.572121
+          "price": 56.572117
         },
         {
           "date": "2026-04-30",
-          "price": 59.62928
+          "price": 59.629284
         },
         {
           "date": "2026-05-31",
-          "price": 61.445995
+          "price": 61.445999
         },
         {
           "date": "2026-06-30",
@@ -4643,7 +4643,522 @@
         }
       ],
       "historyStart": "2016-12-31",
-      "summary": "Costi 7.0/10 · diversificazione 8.2/10 · robustezza 5.7/10 · trend lungo 7.7/10."
+      "summary": "Costi 7.0/10 · diversificazione 8.2/10 · robustezza 5.7/10 · trend lungo 8.5/10."
+    },
+    {
+      "ticker": "MVOL.L",
+      "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF",
+      "category": "Fattoriale difensivo",
+      "role": "DIVERSIFICAZIONE",
+      "isin": "IE00B8FHGS14",
+      "tvSymbol": "LSE:MVOL",
+      "exchange": "London Stock Exchange",
+      "quoteCurrency": "USD",
+      "ter": 0.3,
+      "replication": "Fisica",
+      "distribution": "Accumulo",
+      "currentPrice": 80.27999877929688,
+      "priceAsOf": "2026-12-24T00:00:00",
+      "return1y": 9.179926712987418,
+      "return3y": 10.45520222042471,
+      "return5y": 5.6959567688642965,
+      "return10y": 8.04088742290785,
+      "drawdown": -28.816027787115715,
+      "currentDrawdown": -0.9255831313076945,
+      "volatility": 9.102437482057779,
+      "monthlyRegime": "GREEN",
+      "weeklyRegime": "GREEN",
+      "monthlyTrendScore": 8.5,
+      "weeklyTrendScore": 8.5,
+      "trendScore": 8.5,
+      "score": 6.825843992437287,
+      "status": "YELLOW",
+      "verdict": "MANTENERE / OSSERVARE",
+      "pacAction": "Vicino ai massimi: continua il PAC senza aumentare la rata per inseguire il prezzo.",
+      "monthlyHistory": [
+        {
+          "date": "2016-12-31",
+          "price": 37.259998
+        },
+        {
+          "date": "2017-01-31",
+          "price": 37.669998
+        },
+        {
+          "date": "2017-02-28",
+          "price": 39.09
+        },
+        {
+          "date": "2017-03-31",
+          "price": 39.27
+        },
+        {
+          "date": "2017-04-30",
+          "price": 39.599998
+        },
+        {
+          "date": "2017-05-31",
+          "price": 40.759998
+        },
+        {
+          "date": "2017-06-30",
+          "price": 40.5
+        },
+        {
+          "date": "2017-07-31",
+          "price": 41.27
+        },
+        {
+          "date": "2017-08-31",
+          "price": 41.560001
+        },
+        {
+          "date": "2017-09-30",
+          "price": 41.669998
+        },
+        {
+          "date": "2017-10-31",
+          "price": 42.349998
+        },
+        {
+          "date": "2017-11-30",
+          "price": 43.389999
+        },
+        {
+          "date": "2017-12-31",
+          "price": 43.740002
+        },
+        {
+          "date": "2018-01-31",
+          "price": 44.93
+        },
+        {
+          "date": "2018-02-28",
+          "price": 43.389999
+        },
+        {
+          "date": "2018-03-31",
+          "price": 42.959999
+        },
+        {
+          "date": "2018-04-30",
+          "price": 43.299999
+        },
+        {
+          "date": "2018-05-31",
+          "price": 43.169998
+        },
+        {
+          "date": "2018-06-30",
+          "price": 43.549999
+        },
+        {
+          "date": "2018-07-31",
+          "price": 44.779999
+        },
+        {
+          "date": "2018-08-31",
+          "price": 45.41
+        },
+        {
+          "date": "2018-09-30",
+          "price": 45.950001
+        },
+        {
+          "date": "2018-10-31",
+          "price": 43.950001
+        },
+        {
+          "date": "2018-11-30",
+          "price": 44.93
+        },
+        {
+          "date": "2018-12-31",
+          "price": 42.689999
+        },
+        {
+          "date": "2019-01-31",
+          "price": 44.740002
+        },
+        {
+          "date": "2019-02-28",
+          "price": 46.275002
+        },
+        {
+          "date": "2019-03-31",
+          "price": 47.080002
+        },
+        {
+          "date": "2019-04-30",
+          "price": 47.549999
+        },
+        {
+          "date": "2019-05-31",
+          "price": 47.200001
+        },
+        {
+          "date": "2019-06-30",
+          "price": 49.330002
+        },
+        {
+          "date": "2019-07-31",
+          "price": 49.955002
+        },
+        {
+          "date": "2019-08-31",
+          "price": 50.48
+        },
+        {
+          "date": "2019-09-30",
+          "price": 51.07
+        },
+        {
+          "date": "2019-10-31",
+          "price": 51.279999
+        },
+        {
+          "date": "2019-11-30",
+          "price": 51.880001
+        },
+        {
+          "date": "2019-12-31",
+          "price": 52.32
+        },
+        {
+          "date": "2020-01-31",
+          "price": 53.599998
+        },
+        {
+          "date": "2020-02-29",
+          "price": 48.799999
+        },
+        {
+          "date": "2020-03-31",
+          "price": 44.970001
+        },
+        {
+          "date": "2020-04-30",
+          "price": 47.599998
+        },
+        {
+          "date": "2020-05-31",
+          "price": 48.66
+        },
+        {
+          "date": "2020-06-30",
+          "price": 48.619999
+        },
+        {
+          "date": "2020-07-31",
+          "price": 50.27
+        },
+        {
+          "date": "2020-08-31",
+          "price": 51.77
+        },
+        {
+          "date": "2020-09-30",
+          "price": 51.080002
+        },
+        {
+          "date": "2020-10-31",
+          "price": 49.41
+        },
+        {
+          "date": "2020-11-30",
+          "price": 52.5
+        },
+        {
+          "date": "2020-12-31",
+          "price": 53.66
+        },
+        {
+          "date": "2021-01-31",
+          "price": 53.0
+        },
+        {
+          "date": "2021-02-28",
+          "price": 52.209999
+        },
+        {
+          "date": "2021-03-31",
+          "price": 54.669998
+        },
+        {
+          "date": "2021-04-30",
+          "price": 56.09
+        },
+        {
+          "date": "2021-05-31",
+          "price": 57.389999
+        },
+        {
+          "date": "2021-06-30",
+          "price": 57.669998
+        },
+        {
+          "date": "2021-07-31",
+          "price": 59.360001
+        },
+        {
+          "date": "2021-08-31",
+          "price": 60.389999
+        },
+        {
+          "date": "2021-09-30",
+          "price": 57.77
+        },
+        {
+          "date": "2021-10-31",
+          "price": 59.400002
+        },
+        {
+          "date": "2021-11-30",
+          "price": 58.529999
+        },
+        {
+          "date": "2021-12-31",
+          "price": 61.52
+        },
+        {
+          "date": "2022-01-31",
+          "price": 57.779999
+        },
+        {
+          "date": "2022-02-28",
+          "price": 57.209999
+        },
+        {
+          "date": "2022-03-31",
+          "price": 60.040001
+        },
+        {
+          "date": "2022-04-30",
+          "price": 57.580002
+        },
+        {
+          "date": "2022-05-31",
+          "price": 56.220001
+        },
+        {
+          "date": "2022-06-30",
+          "price": 53.889999
+        },
+        {
+          "date": "2022-07-31",
+          "price": 55.669998
+        },
+        {
+          "date": "2022-08-31",
+          "price": 54.389999
+        },
+        {
+          "date": "2022-09-30",
+          "price": 51.080002
+        },
+        {
+          "date": "2022-10-31",
+          "price": 53.360001
+        },
+        {
+          "date": "2022-11-30",
+          "price": 55.82
+        },
+        {
+          "date": "2022-12-31",
+          "price": 55.599998
+        },
+        {
+          "date": "2023-01-31",
+          "price": 56.200001
+        },
+        {
+          "date": "2023-02-28",
+          "price": 54.599998
+        },
+        {
+          "date": "2023-03-31",
+          "price": 56.540001
+        },
+        {
+          "date": "2023-04-30",
+          "price": 58.119999
+        },
+        {
+          "date": "2023-05-31",
+          "price": 55.689999
+        },
+        {
+          "date": "2023-06-30",
+          "price": 57.400002
+        },
+        {
+          "date": "2023-07-31",
+          "price": 58.25
+        },
+        {
+          "date": "2023-08-31",
+          "price": 57.5
+        },
+        {
+          "date": "2023-09-30",
+          "price": 55.98
+        },
+        {
+          "date": "2023-10-31",
+          "price": 55.009998
+        },
+        {
+          "date": "2023-11-30",
+          "price": 58.07
+        },
+        {
+          "date": "2023-12-31",
+          "price": 59.650002
+        },
+        {
+          "date": "2024-01-31",
+          "price": 61.27
+        },
+        {
+          "date": "2024-02-29",
+          "price": 61.59
+        },
+        {
+          "date": "2024-03-31",
+          "price": 63.110001
+        },
+        {
+          "date": "2024-04-30",
+          "price": 60.919998
+        },
+        {
+          "date": "2024-05-31",
+          "price": 61.759998
+        },
+        {
+          "date": "2024-06-30",
+          "price": 62.77
+        },
+        {
+          "date": "2024-07-31",
+          "price": 65.650002
+        },
+        {
+          "date": "2024-08-31",
+          "price": 68.419998
+        },
+        {
+          "date": "2024-09-30",
+          "price": 68.779999
+        },
+        {
+          "date": "2024-10-31",
+          "price": 67.43
+        },
+        {
+          "date": "2024-11-30",
+          "price": 69.669998
+        },
+        {
+          "date": "2024-12-31",
+          "price": 66.260002
+        },
+        {
+          "date": "2025-01-31",
+          "price": 68.949997
+        },
+        {
+          "date": "2025-02-28",
+          "price": 70.480003
+        },
+        {
+          "date": "2025-03-31",
+          "price": 71.260002
+        },
+        {
+          "date": "2025-04-30",
+          "price": 71.629997
+        },
+        {
+          "date": "2025-05-31",
+          "price": 72.650002
+        },
+        {
+          "date": "2025-06-30",
+          "price": 72.919998
+        },
+        {
+          "date": "2025-07-31",
+          "price": 71.910004
+        },
+        {
+          "date": "2025-08-31",
+          "price": 73.199997
+        },
+        {
+          "date": "2025-09-30",
+          "price": 73.25
+        },
+        {
+          "date": "2025-10-31",
+          "price": 71.75
+        },
+        {
+          "date": "2025-11-30",
+          "price": 73.669998
+        },
+        {
+          "date": "2025-12-31",
+          "price": 73.559998
+        },
+        {
+          "date": "2026-01-31",
+          "price": 73.629997
+        },
+        {
+          "date": "2026-02-28",
+          "price": 77.019997
+        },
+        {
+          "date": "2026-03-31",
+          "price": 73.089996
+        },
+        {
+          "date": "2026-04-30",
+          "price": 73.660004
+        },
+        {
+          "date": "2026-05-31",
+          "price": 74.160004
+        },
+        {
+          "date": "2026-06-30",
+          "price": 73.949997
+        },
+        {
+          "date": "2026-07-31",
+          "price": 76.209999
+        },
+        {
+          "date": "2026-08-31",
+          "price": 78.639999
+        },
+        {
+          "date": "2026-09-30",
+          "price": 75.830002
+        },
+        {
+          "date": "2026-10-31",
+          "price": 80.120003
+        },
+        {
+          "date": "2026-11-30",
+          "price": 79.510002
+        }
+      ],
+      "historyStart": "2016-12-31",
+      "summary": "Costi 5.5/10 · diversificazione 8.0/10 · robustezza 5.2/10 · trend lungo 8.5/10."
     },
     {
       "ticker": "IWQU.L",
@@ -4669,9 +5184,9 @@
       "monthlyRegime": "GREEN",
       "weeklyRegime": "YELLOW",
       "monthlyTrendScore": 8.5,
-      "weeklyTrendScore": 4.5,
-      "trendScore": 7.299999999999999,
-      "score": 6.742212308397945,
+      "weeklyTrendScore": 6.0,
+      "trendScore": 7.749999999999999,
+      "score": 6.809712308397945,
       "status": "YELLOW",
       "verdict": "MANTENERE / OSSERVARE",
       "pacAction": "Mantieni la rata ordinaria.",
@@ -5158,7 +5673,7 @@
         }
       ],
       "historyStart": "2016-12-31",
-      "summary": "Costi 5.5/10 · diversificazione 8.0/10 · robustezza 5.6/10 · trend lungo 7.3/10."
+      "summary": "Costi 5.5/10 · diversificazione 8.0/10 · robustezza 5.6/10 · trend lungo 7.7/10."
     },
     {
       "ticker": "SGLN.L",
@@ -5676,521 +6191,6 @@
       "summary": "Costi 8.2/10 · diversificazione 6.5/10 · robustezza 6.8/10 · trend lungo 3.9/10."
     },
     {
-      "ticker": "MVOL.L",
-      "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF",
-      "category": "Fattoriale difensivo",
-      "role": "DIVERSIFICAZIONE",
-      "isin": "IE00B8FHGS14",
-      "tvSymbol": "LSE:MVOL",
-      "exchange": "London Stock Exchange",
-      "quoteCurrency": "USD",
-      "ter": 0.3,
-      "replication": "Fisica",
-      "distribution": "Accumulo",
-      "currentPrice": 80.27999877929688,
-      "priceAsOf": "2026-12-24T00:00:00",
-      "return1y": 9.179926712987418,
-      "return3y": 10.45520222042471,
-      "return5y": 5.6959567688642965,
-      "return10y": 8.04088742290785,
-      "drawdown": -28.816027787115715,
-      "currentDrawdown": -0.9255831313076945,
-      "volatility": 9.102437482057779,
-      "monthlyRegime": "GREEN",
-      "weeklyRegime": "YELLOW",
-      "monthlyTrendScore": 8.5,
-      "weeklyTrendScore": 6.0,
-      "trendScore": 7.749999999999999,
-      "score": 6.713343992437286,
-      "status": "YELLOW",
-      "verdict": "MANTENERE / OSSERVARE",
-      "pacAction": "Mantieni la rata ordinaria.",
-      "monthlyHistory": [
-        {
-          "date": "2016-12-31",
-          "price": 37.259998
-        },
-        {
-          "date": "2017-01-31",
-          "price": 37.669998
-        },
-        {
-          "date": "2017-02-28",
-          "price": 39.09
-        },
-        {
-          "date": "2017-03-31",
-          "price": 39.27
-        },
-        {
-          "date": "2017-04-30",
-          "price": 39.599998
-        },
-        {
-          "date": "2017-05-31",
-          "price": 40.759998
-        },
-        {
-          "date": "2017-06-30",
-          "price": 40.5
-        },
-        {
-          "date": "2017-07-31",
-          "price": 41.27
-        },
-        {
-          "date": "2017-08-31",
-          "price": 41.560001
-        },
-        {
-          "date": "2017-09-30",
-          "price": 41.669998
-        },
-        {
-          "date": "2017-10-31",
-          "price": 42.349998
-        },
-        {
-          "date": "2017-11-30",
-          "price": 43.389999
-        },
-        {
-          "date": "2017-12-31",
-          "price": 43.740002
-        },
-        {
-          "date": "2018-01-31",
-          "price": 44.93
-        },
-        {
-          "date": "2018-02-28",
-          "price": 43.389999
-        },
-        {
-          "date": "2018-03-31",
-          "price": 42.959999
-        },
-        {
-          "date": "2018-04-30",
-          "price": 43.299999
-        },
-        {
-          "date": "2018-05-31",
-          "price": 43.169998
-        },
-        {
-          "date": "2018-06-30",
-          "price": 43.549999
-        },
-        {
-          "date": "2018-07-31",
-          "price": 44.779999
-        },
-        {
-          "date": "2018-08-31",
-          "price": 45.41
-        },
-        {
-          "date": "2018-09-30",
-          "price": 45.950001
-        },
-        {
-          "date": "2018-10-31",
-          "price": 43.950001
-        },
-        {
-          "date": "2018-11-30",
-          "price": 44.93
-        },
-        {
-          "date": "2018-12-31",
-          "price": 42.689999
-        },
-        {
-          "date": "2019-01-31",
-          "price": 44.740002
-        },
-        {
-          "date": "2019-02-28",
-          "price": 46.275002
-        },
-        {
-          "date": "2019-03-31",
-          "price": 47.080002
-        },
-        {
-          "date": "2019-04-30",
-          "price": 47.549999
-        },
-        {
-          "date": "2019-05-31",
-          "price": 47.200001
-        },
-        {
-          "date": "2019-06-30",
-          "price": 49.330002
-        },
-        {
-          "date": "2019-07-31",
-          "price": 49.955002
-        },
-        {
-          "date": "2019-08-31",
-          "price": 50.48
-        },
-        {
-          "date": "2019-09-30",
-          "price": 51.07
-        },
-        {
-          "date": "2019-10-31",
-          "price": 51.279999
-        },
-        {
-          "date": "2019-11-30",
-          "price": 51.880001
-        },
-        {
-          "date": "2019-12-31",
-          "price": 52.32
-        },
-        {
-          "date": "2020-01-31",
-          "price": 53.599998
-        },
-        {
-          "date": "2020-02-29",
-          "price": 48.799999
-        },
-        {
-          "date": "2020-03-31",
-          "price": 44.970001
-        },
-        {
-          "date": "2020-04-30",
-          "price": 47.599998
-        },
-        {
-          "date": "2020-05-31",
-          "price": 48.66
-        },
-        {
-          "date": "2020-06-30",
-          "price": 48.619999
-        },
-        {
-          "date": "2020-07-31",
-          "price": 50.27
-        },
-        {
-          "date": "2020-08-31",
-          "price": 51.77
-        },
-        {
-          "date": "2020-09-30",
-          "price": 51.080002
-        },
-        {
-          "date": "2020-10-31",
-          "price": 49.41
-        },
-        {
-          "date": "2020-11-30",
-          "price": 52.5
-        },
-        {
-          "date": "2020-12-31",
-          "price": 53.66
-        },
-        {
-          "date": "2021-01-31",
-          "price": 53.0
-        },
-        {
-          "date": "2021-02-28",
-          "price": 52.209999
-        },
-        {
-          "date": "2021-03-31",
-          "price": 54.669998
-        },
-        {
-          "date": "2021-04-30",
-          "price": 56.09
-        },
-        {
-          "date": "2021-05-31",
-          "price": 57.389999
-        },
-        {
-          "date": "2021-06-30",
-          "price": 57.669998
-        },
-        {
-          "date": "2021-07-31",
-          "price": 59.360001
-        },
-        {
-          "date": "2021-08-31",
-          "price": 60.389999
-        },
-        {
-          "date": "2021-09-30",
-          "price": 57.77
-        },
-        {
-          "date": "2021-10-31",
-          "price": 59.400002
-        },
-        {
-          "date": "2021-11-30",
-          "price": 58.529999
-        },
-        {
-          "date": "2021-12-31",
-          "price": 61.52
-        },
-        {
-          "date": "2022-01-31",
-          "price": 57.779999
-        },
-        {
-          "date": "2022-02-28",
-          "price": 57.209999
-        },
-        {
-          "date": "2022-03-31",
-          "price": 60.040001
-        },
-        {
-          "date": "2022-04-30",
-          "price": 57.580002
-        },
-        {
-          "date": "2022-05-31",
-          "price": 56.220001
-        },
-        {
-          "date": "2022-06-30",
-          "price": 53.889999
-        },
-        {
-          "date": "2022-07-31",
-          "price": 55.669998
-        },
-        {
-          "date": "2022-08-31",
-          "price": 54.389999
-        },
-        {
-          "date": "2022-09-30",
-          "price": 51.080002
-        },
-        {
-          "date": "2022-10-31",
-          "price": 53.360001
-        },
-        {
-          "date": "2022-11-30",
-          "price": 55.82
-        },
-        {
-          "date": "2022-12-31",
-          "price": 55.599998
-        },
-        {
-          "date": "2023-01-31",
-          "price": 56.200001
-        },
-        {
-          "date": "2023-02-28",
-          "price": 54.599998
-        },
-        {
-          "date": "2023-03-31",
-          "price": 56.540001
-        },
-        {
-          "date": "2023-04-30",
-          "price": 58.119999
-        },
-        {
-          "date": "2023-05-31",
-          "price": 55.689999
-        },
-        {
-          "date": "2023-06-30",
-          "price": 57.400002
-        },
-        {
-          "date": "2023-07-31",
-          "price": 58.25
-        },
-        {
-          "date": "2023-08-31",
-          "price": 57.5
-        },
-        {
-          "date": "2023-09-30",
-          "price": 55.98
-        },
-        {
-          "date": "2023-10-31",
-          "price": 55.009998
-        },
-        {
-          "date": "2023-11-30",
-          "price": 58.07
-        },
-        {
-          "date": "2023-12-31",
-          "price": 59.650002
-        },
-        {
-          "date": "2024-01-31",
-          "price": 61.27
-        },
-        {
-          "date": "2024-02-29",
-          "price": 61.59
-        },
-        {
-          "date": "2024-03-31",
-          "price": 63.110001
-        },
-        {
-          "date": "2024-04-30",
-          "price": 60.919998
-        },
-        {
-          "date": "2024-05-31",
-          "price": 61.759998
-        },
-        {
-          "date": "2024-06-30",
-          "price": 62.77
-        },
-        {
-          "date": "2024-07-31",
-          "price": 65.650002
-        },
-        {
-          "date": "2024-08-31",
-          "price": 68.419998
-        },
-        {
-          "date": "2024-09-30",
-          "price": 68.779999
-        },
-        {
-          "date": "2024-10-31",
-          "price": 67.43
-        },
-        {
-          "date": "2024-11-30",
-          "price": 69.669998
-        },
-        {
-          "date": "2024-12-31",
-          "price": 66.260002
-        },
-        {
-          "date": "2025-01-31",
-          "price": 68.949997
-        },
-        {
-          "date": "2025-02-28",
-          "price": 70.480003
-        },
-        {
-          "date": "2025-03-31",
-          "price": 71.260002
-        },
-        {
-          "date": "2025-04-30",
-          "price": 71.629997
-        },
-        {
-          "date": "2025-05-31",
-          "price": 72.650002
-        },
-        {
-          "date": "2025-06-30",
-          "price": 72.919998
-        },
-        {
-          "date": "2025-07-31",
-          "price": 71.910004
-        },
-        {
-          "date": "2025-08-31",
-          "price": 73.199997
-        },
-        {
-          "date": "2025-09-30",
-          "price": 73.25
-        },
-        {
-          "date": "2025-10-31",
-          "price": 71.75
-        },
-        {
-          "date": "2025-11-30",
-          "price": 73.669998
-        },
-        {
-          "date": "2025-12-31",
-          "price": 73.559998
-        },
-        {
-          "date": "2026-01-31",
-          "price": 73.629997
-        },
-        {
-          "date": "2026-02-28",
-          "price": 77.019997
-        },
-        {
-          "date": "2026-03-31",
-          "price": 73.089996
-        },
-        {
-          "date": "2026-04-30",
-          "price": 73.660004
-        },
-        {
-          "date": "2026-05-31",
-          "price": 74.160004
-        },
-        {
-          "date": "2026-06-30",
-          "price": 73.949997
-        },
-        {
-          "date": "2026-07-31",
-          "price": 76.209999
-        },
-        {
-          "date": "2026-08-31",
-          "price": 78.639999
-        },
-        {
-          "date": "2026-09-30",
-          "price": 75.830002
-        },
-        {
-          "date": "2026-10-31",
-          "price": 80.120003
-        },
-        {
-          "date": "2026-11-30",
-          "price": 79.510002
-        }
-      ],
-      "historyStart": "2016-12-31",
-      "summary": "Costi 5.5/10 · diversificazione 8.0/10 · robustezza 5.2/10 · trend lungo 7.7/10."
-    },
-    {
       "ticker": "IUIT.L",
       "name": "iShares S&P 500 Information Technology Sector UCITS ETF",
       "category": "Tecnologia",
@@ -6704,521 +6704,6 @@
       ],
       "historyStart": "2016-12-31",
       "summary": "Costi 7.8/10 · diversificazione 5.2/10 · robustezza 6.9/10 · trend lungo 4.9/10."
-    },
-    {
-      "ticker": "VFEM.L",
-      "name": "Vanguard FTSE Emerging Markets UCITS ETF",
-      "category": "Emergenti",
-      "role": "DIVERSIFICAZIONE",
-      "isin": "IE00B3VVMM84",
-      "tvSymbol": "LSE:VFEM",
-      "exchange": "London Stock Exchange",
-      "quoteCurrency": "GBP",
-      "ter": 0.22,
-      "replication": "Fisica",
-      "distribution": "Distribuzione",
-      "currentPrice": 57.162498474121094,
-      "priceAsOf": "2026-12-24T00:00:00",
-      "return1y": 5.642898410541997,
-      "return3y": 12.534784298017442,
-      "return5y": 5.8437494869409745,
-      "return10y": 6.593959987817066,
-      "drawdown": -25.913300483359425,
-      "currentDrawdown": -9.034124148750832,
-      "volatility": 18.707914579117983,
-      "monthlyRegime": "YELLOW",
-      "weeklyRegime": "YELLOW",
-      "monthlyTrendScore": 6.0,
-      "weeklyTrendScore": 4.5,
-      "trendScore": 5.549999999999999,
-      "score": 6.418169258965319,
-      "status": "YELLOW",
-      "verdict": "MANTENERE / OSSERVARE",
-      "pacAction": "Mantieni la rata ordinaria.",
-      "monthlyHistory": [
-        {
-          "date": "2016-12-31",
-          "price": 30.520088
-        },
-        {
-          "date": "2017-01-31",
-          "price": 31.377394
-        },
-        {
-          "date": "2017-02-28",
-          "price": 32.604897
-        },
-        {
-          "date": "2017-03-31",
-          "price": 33.230576
-        },
-        {
-          "date": "2017-04-30",
-          "price": 32.656303
-        },
-        {
-          "date": "2017-05-31",
-          "price": 33.168068
-        },
-        {
-          "date": "2017-06-30",
-          "price": 33.121777
-        },
-        {
-          "date": "2017-07-31",
-          "price": 34.494137
-        },
-        {
-          "date": "2017-08-31",
-          "price": 36.322674
-        },
-        {
-          "date": "2017-09-30",
-          "price": 34.625923
-        },
-        {
-          "date": "2017-10-31",
-          "price": 35.708485
-        },
-        {
-          "date": "2017-11-30",
-          "price": 35.203026
-        },
-        {
-          "date": "2017-12-31",
-          "price": 36.602352
-        },
-        {
-          "date": "2018-01-31",
-          "price": 37.86657
-        },
-        {
-          "date": "2018-02-28",
-          "price": 37.316204
-        },
-        {
-          "date": "2018-03-31",
-          "price": 35.912777
-        },
-        {
-          "date": "2018-04-30",
-          "price": 36.080776
-        },
-        {
-          "date": "2018-05-31",
-          "price": 35.864784
-        },
-        {
-          "date": "2018-06-30",
-          "price": 34.83667
-        },
-        {
-          "date": "2018-07-31",
-          "price": 36.36216
-        },
-        {
-          "date": "2018-08-31",
-          "price": 35.186039
-        },
-        {
-          "date": "2018-09-30",
-          "price": 35.045727
-        },
-        {
-          "date": "2018-10-31",
-          "price": 32.95639
-        },
-        {
-          "date": "2018-11-30",
-          "price": 34.489243
-        },
-        {
-          "date": "2018-12-31",
-          "price": 33.819519
-        },
-        {
-          "date": "2019-01-31",
-          "price": 35.581833
-        },
-        {
-          "date": "2019-02-28",
-          "price": 35.020996
-        },
-        {
-          "date": "2019-03-31",
-          "price": 36.269554
-        },
-        {
-          "date": "2019-04-30",
-          "price": 37.07822
-        },
-        {
-          "date": "2019-05-31",
-          "price": 35.879574
-        },
-        {
-          "date": "2019-06-30",
-          "price": 37.48119
-        },
-        {
-          "date": "2019-07-31",
-          "price": 38.704273
-        },
-        {
-          "date": "2019-08-31",
-          "price": 36.943104
-        },
-        {
-          "date": "2019-09-30",
-          "price": 37.454613
-        },
-        {
-          "date": "2019-10-31",
-          "price": 36.847431
-        },
-        {
-          "date": "2019-11-30",
-          "price": 37.151024
-        },
-        {
-          "date": "2019-12-31",
-          "price": 38.938736
-        },
-        {
-          "date": "2020-01-31",
-          "price": 36.625488
-        },
-        {
-          "date": "2020-02-29",
-          "price": 35.546551
-        },
-        {
-          "date": "2020-03-31",
-          "price": 31.498533
-        },
-        {
-          "date": "2020-04-30",
-          "price": 33.469429
-        },
-        {
-          "date": "2020-05-31",
-          "price": 34.458042
-        },
-        {
-          "date": "2020-06-30",
-          "price": 37.030468
-        },
-        {
-          "date": "2020-07-31",
-          "price": 37.744267
-        },
-        {
-          "date": "2020-08-31",
-          "price": 38.947338
-        },
-        {
-          "date": "2020-09-30",
-          "price": 38.888348
-        },
-        {
-          "date": "2020-10-31",
-          "price": 39.445248
-        },
-        {
-          "date": "2020-11-30",
-          "price": 41.542168
-        },
-        {
-          "date": "2020-12-31",
-          "price": 43.295719
-        },
-        {
-          "date": "2021-01-31",
-          "price": 44.407406
-        },
-        {
-          "date": "2021-02-28",
-          "price": 44.049004
-        },
-        {
-          "date": "2021-03-31",
-          "price": 44.008839
-        },
-        {
-          "date": "2021-04-30",
-          "price": 44.59351
-        },
-        {
-          "date": "2021-05-31",
-          "price": 44.217335
-        },
-        {
-          "date": "2021-06-30",
-          "price": 45.798515
-        },
-        {
-          "date": "2021-07-31",
-          "price": 42.843838
-        },
-        {
-          "date": "2021-08-31",
-          "price": 44.250931
-        },
-        {
-          "date": "2021-09-30",
-          "price": 43.774097
-        },
-        {
-          "date": "2021-10-31",
-          "price": 43.451252
-        },
-        {
-          "date": "2021-11-30",
-          "price": 43.152397
-        },
-        {
-          "date": "2021-12-31",
-          "price": 43.340008
-        },
-        {
-          "date": "2022-01-31",
-          "price": 43.476067
-        },
-        {
-          "date": "2022-02-28",
-          "price": 41.975208
-        },
-        {
-          "date": "2022-03-31",
-          "price": 41.743843
-        },
-        {
-          "date": "2022-04-30",
-          "price": 41.532684
-        },
-        {
-          "date": "2022-05-31",
-          "price": 41.209347
-        },
-        {
-          "date": "2022-06-30",
-          "price": 40.864056
-        },
-        {
-          "date": "2022-07-31",
-          "price": 40.421585
-        },
-        {
-          "date": "2022-08-31",
-          "price": 42.487152
-        },
-        {
-          "date": "2022-09-30",
-          "price": 40.040062
-        },
-        {
-          "date": "2022-10-31",
-          "price": 37.197605
-        },
-        {
-          "date": "2022-11-30",
-          "price": 40.887604
-        },
-        {
-          "date": "2022-12-31",
-          "price": 40.138546
-        },
-        {
-          "date": "2023-01-31",
-          "price": 42.135509
-        },
-        {
-          "date": "2023-02-28",
-          "price": 39.948353
-        },
-        {
-          "date": "2023-03-31",
-          "price": 40.373158
-        },
-        {
-          "date": "2023-04-30",
-          "price": 39.287273
-        },
-        {
-          "date": "2023-05-31",
-          "price": 38.510342
-        },
-        {
-          "date": "2023-06-30",
-          "price": 39.424698
-        },
-        {
-          "date": "2023-07-31",
-          "price": 41.303814
-        },
-        {
-          "date": "2023-08-31",
-          "price": 39.493355
-        },
-        {
-          "date": "2023-09-30",
-          "price": 39.99826
-        },
-        {
-          "date": "2023-10-31",
-          "price": 38.526798
-        },
-        {
-          "date": "2023-11-30",
-          "price": 39.615913
-        },
-        {
-          "date": "2023-12-31",
-          "price": 40.682556
-        },
-        {
-          "date": "2024-01-31",
-          "price": 39.722397
-        },
-        {
-          "date": "2024-02-29",
-          "price": 41.012688
-        },
-        {
-          "date": "2024-03-31",
-          "price": 41.995998
-        },
-        {
-          "date": "2024-04-30",
-          "price": 42.93774
-        },
-        {
-          "date": "2024-05-31",
-          "price": 42.839836
-        },
-        {
-          "date": "2024-06-30",
-          "price": 44.457993
-        },
-        {
-          "date": "2024-07-31",
-          "price": 44.07724
-        },
-        {
-          "date": "2024-08-31",
-          "price": 43.466171
-        },
-        {
-          "date": "2024-09-30",
-          "price": 45.996517
-        },
-        {
-          "date": "2024-10-31",
-          "price": 46.079681
-        },
-        {
-          "date": "2024-11-30",
-          "price": 45.865826
-        },
-        {
-          "date": "2024-12-31",
-          "price": 46.582748
-        },
-        {
-          "date": "2025-01-31",
-          "price": 47.597694
-        },
-        {
-          "date": "2025-02-28",
-          "price": 46.732845
-        },
-        {
-          "date": "2025-03-31",
-          "price": 46.173168
-        },
-        {
-          "date": "2025-04-30",
-          "price": 44.631264
-        },
-        {
-          "date": "2025-05-31",
-          "price": 46.132458
-        },
-        {
-          "date": "2025-06-30",
-          "price": 47.65657
-        },
-        {
-          "date": "2025-07-31",
-          "price": 50.117897
-        },
-        {
-          "date": "2025-08-31",
-          "price": 50.545429
-        },
-        {
-          "date": "2025-09-30",
-          "price": 53.667549
-        },
-        {
-          "date": "2025-10-31",
-          "price": 55.849777
-        },
-        {
-          "date": "2025-11-30",
-          "price": 54.684467
-        },
-        {
-          "date": "2025-12-31",
-          "price": 54.456184
-        },
-        {
-          "date": "2026-01-31",
-          "price": 56.367184
-        },
-        {
-          "date": "2026-02-28",
-          "price": 58.683842
-        },
-        {
-          "date": "2026-03-31",
-          "price": 54.624706
-        },
-        {
-          "date": "2026-04-30",
-          "price": 58.455013
-        },
-        {
-          "date": "2026-05-31",
-          "price": 60.220577
-        },
-        {
-          "date": "2026-06-30",
-          "price": 60.997524
-        },
-        {
-          "date": "2026-07-31",
-          "price": 59.441967
-        },
-        {
-          "date": "2026-08-31",
-          "price": 61.175297
-        },
-        {
-          "date": "2026-09-30",
-          "price": 61.073395
-        },
-        {
-          "date": "2026-10-31",
-          "price": 56.671577
-        },
-        {
-          "date": "2026-11-30",
-          "price": 57.765812
-        }
-      ],
-      "historyStart": "2016-12-31",
-      "summary": "Costi 6.7/10 · diversificazione 7.2/10 · robustezza 5.1/10 · trend lungo 5.5/10."
     },
     {
       "ticker": "EIMI.L",
@@ -7736,6 +7221,521 @@
       "summary": "Costi 7.3/10 · diversificazione 7.2/10 · robustezza 4.7/10 · trend lungo 4.9/10."
     },
     {
+      "ticker": "VFEM.L",
+      "name": "Vanguard FTSE Emerging Markets UCITS ETF",
+      "category": "Emergenti",
+      "role": "DIVERSIFICAZIONE",
+      "isin": "IE00B3VVMM84",
+      "tvSymbol": "LSE:VFEM",
+      "exchange": "London Stock Exchange",
+      "quoteCurrency": "GBP",
+      "ter": 0.22,
+      "replication": "Fisica",
+      "distribution": "Distribuzione",
+      "currentPrice": 57.162498474121094,
+      "priceAsOf": "2026-12-24T00:00:00",
+      "return1y": 5.642905858367997,
+      "return3y": 12.5347807246317,
+      "return5y": 5.8437494869409745,
+      "return10y": 6.593958640092534,
+      "drawdown": -25.91329109318109,
+      "currentDrawdown": -9.034129670871083,
+      "volatility": 18.707917203115894,
+      "monthlyRegime": "YELLOW",
+      "weeklyRegime": "RED",
+      "monthlyTrendScore": 6.0,
+      "weeklyTrendScore": 2.5,
+      "trendScore": 4.949999999999999,
+      "score": 6.328169308815545,
+      "status": "YELLOW",
+      "verdict": "MANTENERE / OSSERVARE",
+      "pacAction": "Mantieni la rata ordinaria.",
+      "monthlyHistory": [
+        {
+          "date": "2016-12-31",
+          "price": 30.520088
+        },
+        {
+          "date": "2017-01-31",
+          "price": 31.377398
+        },
+        {
+          "date": "2017-02-28",
+          "price": 32.604908
+        },
+        {
+          "date": "2017-03-31",
+          "price": 33.230572
+        },
+        {
+          "date": "2017-04-30",
+          "price": 32.656292
+        },
+        {
+          "date": "2017-05-31",
+          "price": 33.168068
+        },
+        {
+          "date": "2017-06-30",
+          "price": 33.12178
+        },
+        {
+          "date": "2017-07-31",
+          "price": 34.494144
+        },
+        {
+          "date": "2017-08-31",
+          "price": 36.322666
+        },
+        {
+          "date": "2017-09-30",
+          "price": 34.625919
+        },
+        {
+          "date": "2017-10-31",
+          "price": 35.708488
+        },
+        {
+          "date": "2017-11-30",
+          "price": 35.203018
+        },
+        {
+          "date": "2017-12-31",
+          "price": 36.602348
+        },
+        {
+          "date": "2018-01-31",
+          "price": 37.866562
+        },
+        {
+          "date": "2018-02-28",
+          "price": 37.316212
+        },
+        {
+          "date": "2018-03-31",
+          "price": 35.912777
+        },
+        {
+          "date": "2018-04-30",
+          "price": 36.080772
+        },
+        {
+          "date": "2018-05-31",
+          "price": 35.864777
+        },
+        {
+          "date": "2018-06-30",
+          "price": 34.83667
+        },
+        {
+          "date": "2018-07-31",
+          "price": 36.362156
+        },
+        {
+          "date": "2018-08-31",
+          "price": 35.186035
+        },
+        {
+          "date": "2018-09-30",
+          "price": 35.045727
+        },
+        {
+          "date": "2018-10-31",
+          "price": 32.956383
+        },
+        {
+          "date": "2018-11-30",
+          "price": 34.489246
+        },
+        {
+          "date": "2018-12-31",
+          "price": 33.819523
+        },
+        {
+          "date": "2019-01-31",
+          "price": 35.581833
+        },
+        {
+          "date": "2019-02-28",
+          "price": 35.021008
+        },
+        {
+          "date": "2019-03-31",
+          "price": 36.269543
+        },
+        {
+          "date": "2019-04-30",
+          "price": 37.078228
+        },
+        {
+          "date": "2019-05-31",
+          "price": 35.87957
+        },
+        {
+          "date": "2019-06-30",
+          "price": 37.481178
+        },
+        {
+          "date": "2019-07-31",
+          "price": 38.704269
+        },
+        {
+          "date": "2019-08-31",
+          "price": 36.943111
+        },
+        {
+          "date": "2019-09-30",
+          "price": 37.454613
+        },
+        {
+          "date": "2019-10-31",
+          "price": 36.847424
+        },
+        {
+          "date": "2019-11-30",
+          "price": 37.151024
+        },
+        {
+          "date": "2019-12-31",
+          "price": 38.938736
+        },
+        {
+          "date": "2020-01-31",
+          "price": 36.625504
+        },
+        {
+          "date": "2020-02-29",
+          "price": 35.546547
+        },
+        {
+          "date": "2020-03-31",
+          "price": 31.498526
+        },
+        {
+          "date": "2020-04-30",
+          "price": 33.469429
+        },
+        {
+          "date": "2020-05-31",
+          "price": 34.458054
+        },
+        {
+          "date": "2020-06-30",
+          "price": 37.030464
+        },
+        {
+          "date": "2020-07-31",
+          "price": 37.744259
+        },
+        {
+          "date": "2020-08-31",
+          "price": 38.947334
+        },
+        {
+          "date": "2020-09-30",
+          "price": 38.888348
+        },
+        {
+          "date": "2020-10-31",
+          "price": 39.445244
+        },
+        {
+          "date": "2020-11-30",
+          "price": 41.542175
+        },
+        {
+          "date": "2020-12-31",
+          "price": 43.295715
+        },
+        {
+          "date": "2021-01-31",
+          "price": 44.40741
+        },
+        {
+          "date": "2021-02-28",
+          "price": 44.049
+        },
+        {
+          "date": "2021-03-31",
+          "price": 44.008839
+        },
+        {
+          "date": "2021-04-30",
+          "price": 44.593502
+        },
+        {
+          "date": "2021-05-31",
+          "price": 44.217327
+        },
+        {
+          "date": "2021-06-30",
+          "price": 45.798512
+        },
+        {
+          "date": "2021-07-31",
+          "price": 42.84383
+        },
+        {
+          "date": "2021-08-31",
+          "price": 44.250919
+        },
+        {
+          "date": "2021-09-30",
+          "price": 43.774094
+        },
+        {
+          "date": "2021-10-31",
+          "price": 43.451244
+        },
+        {
+          "date": "2021-11-30",
+          "price": 43.152397
+        },
+        {
+          "date": "2021-12-31",
+          "price": 43.340012
+        },
+        {
+          "date": "2022-01-31",
+          "price": 43.476055
+        },
+        {
+          "date": "2022-02-28",
+          "price": 41.975224
+        },
+        {
+          "date": "2022-03-31",
+          "price": 41.743835
+        },
+        {
+          "date": "2022-04-30",
+          "price": 41.532681
+        },
+        {
+          "date": "2022-05-31",
+          "price": 41.209335
+        },
+        {
+          "date": "2022-06-30",
+          "price": 40.864052
+        },
+        {
+          "date": "2022-07-31",
+          "price": 40.421604
+        },
+        {
+          "date": "2022-08-31",
+          "price": 42.487144
+        },
+        {
+          "date": "2022-09-30",
+          "price": 40.040051
+        },
+        {
+          "date": "2022-10-31",
+          "price": 37.197605
+        },
+        {
+          "date": "2022-11-30",
+          "price": 40.887608
+        },
+        {
+          "date": "2022-12-31",
+          "price": 40.138542
+        },
+        {
+          "date": "2023-01-31",
+          "price": 42.135506
+        },
+        {
+          "date": "2023-02-28",
+          "price": 39.948345
+        },
+        {
+          "date": "2023-03-31",
+          "price": 40.373158
+        },
+        {
+          "date": "2023-04-30",
+          "price": 39.287266
+        },
+        {
+          "date": "2023-05-31",
+          "price": 38.510342
+        },
+        {
+          "date": "2023-06-30",
+          "price": 39.42469
+        },
+        {
+          "date": "2023-07-31",
+          "price": 41.303802
+        },
+        {
+          "date": "2023-08-31",
+          "price": 39.493359
+        },
+        {
+          "date": "2023-09-30",
+          "price": 39.998257
+        },
+        {
+          "date": "2023-10-31",
+          "price": 38.526794
+        },
+        {
+          "date": "2023-11-30",
+          "price": 39.615906
+        },
+        {
+          "date": "2023-12-31",
+          "price": 40.682552
+        },
+        {
+          "date": "2024-01-31",
+          "price": 39.722393
+        },
+        {
+          "date": "2024-02-29",
+          "price": 41.012688
+        },
+        {
+          "date": "2024-03-31",
+          "price": 41.996006
+        },
+        {
+          "date": "2024-04-30",
+          "price": 42.937744
+        },
+        {
+          "date": "2024-05-31",
+          "price": 42.83984
+        },
+        {
+          "date": "2024-06-30",
+          "price": 44.457996
+        },
+        {
+          "date": "2024-07-31",
+          "price": 44.077244
+        },
+        {
+          "date": "2024-08-31",
+          "price": 43.466179
+        },
+        {
+          "date": "2024-09-30",
+          "price": 45.996521
+        },
+        {
+          "date": "2024-10-31",
+          "price": 46.079685
+        },
+        {
+          "date": "2024-11-30",
+          "price": 45.865826
+        },
+        {
+          "date": "2024-12-31",
+          "price": 46.582756
+        },
+        {
+          "date": "2025-01-31",
+          "price": 47.597694
+        },
+        {
+          "date": "2025-02-28",
+          "price": 46.732845
+        },
+        {
+          "date": "2025-03-31",
+          "price": 46.173164
+        },
+        {
+          "date": "2025-04-30",
+          "price": 44.631268
+        },
+        {
+          "date": "2025-05-31",
+          "price": 46.132462
+        },
+        {
+          "date": "2025-06-30",
+          "price": 47.656567
+        },
+        {
+          "date": "2025-07-31",
+          "price": 50.117897
+        },
+        {
+          "date": "2025-08-31",
+          "price": 50.545429
+        },
+        {
+          "date": "2025-09-30",
+          "price": 53.667549
+        },
+        {
+          "date": "2025-10-31",
+          "price": 55.849777
+        },
+        {
+          "date": "2025-11-30",
+          "price": 54.684464
+        },
+        {
+          "date": "2025-12-31",
+          "price": 54.456184
+        },
+        {
+          "date": "2026-01-31",
+          "price": 56.367184
+        },
+        {
+          "date": "2026-02-28",
+          "price": 58.683842
+        },
+        {
+          "date": "2026-03-31",
+          "price": 54.624706
+        },
+        {
+          "date": "2026-04-30",
+          "price": 58.455013
+        },
+        {
+          "date": "2026-05-31",
+          "price": 60.220577
+        },
+        {
+          "date": "2026-06-30",
+          "price": 60.99752
+        },
+        {
+          "date": "2026-07-31",
+          "price": 59.441971
+        },
+        {
+          "date": "2026-08-31",
+          "price": 61.175301
+        },
+        {
+          "date": "2026-09-30",
+          "price": 61.073395
+        },
+        {
+          "date": "2026-10-31",
+          "price": 56.671577
+        },
+        {
+          "date": "2026-11-30",
+          "price": 57.765812
+        }
+      ],
+      "historyStart": "2016-12-31",
+      "summary": "Costi 6.7/10 · diversificazione 7.2/10 · robustezza 5.1/10 · trend lungo 4.9/10."
+    },
+    {
       "ticker": "EQQQ.L",
       "name": "Invesco EQQQ NASDAQ-100 UCITS ETF",
       "category": "Tecnologia / Nasdaq",
@@ -7757,18 +7757,18 @@
       "currentDrawdown": -20.202955796998467,
       "volatility": 42.1080225305745,
       "monthlyRegime": "YELLOW",
-      "weeklyRegime": "GREEN",
+      "weeklyRegime": "YELLOW",
       "monthlyTrendScore": 6.0,
-      "weeklyTrendScore": 8.5,
-      "trendScore": 6.749999999999999,
-      "score": 6.127893704929566,
+      "weeklyTrendScore": 6.0,
+      "trendScore": 5.999999999999999,
+      "score": 6.015393704929566,
       "status": "YELLOW",
       "verdict": "MANTENERE / OSSERVARE",
       "pacAction": "Ritracciamento ampio ma trend lungo ancora valido: non uscire per rumore di breve.",
       "monthlyHistory": [
         {
           "date": "2016-12-31",
-          "price": 9797.405273
+          "price": 9797.404297
         },
         {
           "date": "2017-01-31",
@@ -7776,11 +7776,11 @@
         },
         {
           "date": "2017-02-28",
-          "price": 10535.055664
+          "price": 10535.054688
         },
         {
           "date": "2017-03-31",
-          "price": 10638.193359
+          "price": 10638.194336
         },
         {
           "date": "2017-04-30",
@@ -7788,7 +7788,7 @@
         },
         {
           "date": "2017-05-31",
-          "price": 10983.038086
+          "price": 10983.037109
         },
         {
           "date": "2017-06-30",
@@ -7816,7 +7816,7 @@
         },
         {
           "date": "2017-12-31",
-          "price": 11686.34668
+          "price": 11686.347656
         },
         {
           "date": "2018-01-31",
@@ -7828,7 +7828,7 @@
         },
         {
           "date": "2018-03-31",
-          "price": 11398.618164
+          "price": 11398.619141
         },
         {
           "date": "2018-04-30",
@@ -7836,7 +7836,7 @@
         },
         {
           "date": "2018-05-31",
-          "price": 12882.050781
+          "price": 12882.052734
         },
         {
           "date": "2018-06-30",
@@ -7848,11 +7848,11 @@
         },
         {
           "date": "2018-08-31",
-          "price": 14437.691406
+          "price": 14437.69043
         },
         {
           "date": "2018-09-30",
-          "price": 14324.90918
+          "price": 14324.911133
         },
         {
           "date": "2018-10-31",
@@ -7868,15 +7868,15 @@
         },
         {
           "date": "2019-01-31",
-          "price": 12850.149414
+          "price": 12850.150391
         },
         {
           "date": "2019-02-28",
-          "price": 13090.566406
+          "price": 13090.56543
         },
         {
           "date": "2019-03-31",
-          "price": 13823.060547
+          "price": 13823.061523
         },
         {
           "date": "2019-04-30",
@@ -7884,7 +7884,7 @@
         },
         {
           "date": "2019-05-31",
-          "price": 13938.025391
+          "price": 13938.024414
         },
         {
           "date": "2019-06-30",
@@ -7896,11 +7896,11 @@
         },
         {
           "date": "2019-08-31",
-          "price": 15390.786133
+          "price": 15390.787109
         },
         {
           "date": "2019-09-30",
-          "price": 15392.010742
+          "price": 15392.009766
         },
         {
           "date": "2019-10-31",
@@ -7912,11 +7912,11 @@
         },
         {
           "date": "2019-12-31",
-          "price": 16150.521484
+          "price": 16150.520508
         },
         {
           "date": "2020-01-31",
-          "price": 16733.363281
+          "price": 16733.361328
         },
         {
           "date": "2020-02-29",
@@ -7972,7 +7972,7 @@
         },
         {
           "date": "2021-03-31",
-          "price": 23285.361328
+          "price": 23285.359375
         },
         {
           "date": "2021-04-30",
@@ -7980,7 +7980,7 @@
         },
         {
           "date": "2021-05-31",
-          "price": 23692.769531
+          "price": 23692.767578
         },
         {
           "date": "2021-06-30",
@@ -8012,7 +8012,7 @@
         },
         {
           "date": "2022-01-31",
-          "price": 26865.652344
+          "price": 26865.650391
         },
         {
           "date": "2022-02-28",
@@ -8080,7 +8080,7 @@
         },
         {
           "date": "2023-06-30",
-          "price": 29137.332031
+          "price": 29137.330078
         },
         {
           "date": "2023-07-31",
@@ -8248,7 +8248,7 @@
         }
       ],
       "historyStart": "2016-12-31",
-      "summary": "Costi 5.5/10 · diversificazione 5.5/10 · robustezza 6.0/10 · trend lungo 6.7/10."
+      "summary": "Costi 5.5/10 · diversificazione 5.5/10 · robustezza 6.0/10 · trend lungo 6.0/10."
     },
     {
       "ticker": "CNDX.L",
@@ -8272,11 +8272,11 @@
       "currentDrawdown": -10.774186528402563,
       "volatility": 22.405370575039576,
       "monthlyRegime": "YELLOW",
-      "weeklyRegime": "RED",
+      "weeklyRegime": "YELLOW",
       "monthlyTrendScore": 6.0,
-      "weeklyTrendScore": 2.5,
-      "trendScore": 4.949999999999999,
-      "score": 5.807891407485117,
+      "weeklyTrendScore": 6.0,
+      "trendScore": 5.999999999999999,
+      "score": 5.965391407485117,
       "status": "YELLOW",
       "verdict": "MANTENERE / OSSERVARE",
       "pacAction": "Mantieni la rata ordinaria.",
@@ -8763,7 +8763,7 @@
         }
       ],
       "historyStart": "2016-12-31",
-      "summary": "Costi 5.0/10 · diversificazione 5.5/10 · robustezza 6.2/10 · trend lungo 4.9/10."
+      "summary": "Costi 5.0/10 · diversificazione 5.5/10 · robustezza 6.2/10 · trend lungo 6.0/10."
     },
     {
       "ticker": "PHAU.L",
@@ -9812,27 +9812,27 @@
       "return1y": -4.586709407578282,
       "return3y": -1.0948203139672819,
       "return5y": -5.767251820316988,
-      "return10y": 5.98398194809715,
-      "drawdown": -66.84555514759323,
-      "currentDrawdown": -52.958858199151436,
+      "return10y": 5.983982811756072,
+      "drawdown": -66.84555230604583,
+      "currentDrawdown": -52.958854167425514,
       "volatility": 28.575706997847067,
       "monthlyRegime": "YELLOW",
       "weeklyRegime": "RED",
       "monthlyTrendScore": 4.5,
       "weeklyTrendScore": 2.5,
       "trendScore": 3.9,
-      "score": 3.2464744425923064,
+      "score": 3.2464744612866974,
       "status": "YELLOW",
       "verdict": "MANTENERE / OSSERVARE",
       "pacAction": "Ritracciamento ampio ma trend lungo ancora valido: non uscire per rumore di breve.",
       "monthlyHistory": [
         {
           "date": "2016-12-31",
-          "price": 375.508026
+          "price": 375.507996
         },
         {
           "date": "2017-01-31",
-          "price": 380.751129
+          "price": 380.75119
         },
         {
           "date": "2017-02-28",
@@ -9844,19 +9844,19 @@
         },
         {
           "date": "2017-04-30",
-          "price": 381.999481
+          "price": 381.999542
         },
         {
           "date": "2017-05-31",
-          "price": 385.84494
+          "price": 385.844879
         },
         {
           "date": "2017-06-30",
-          "price": 384.446564
+          "price": 384.446533
         },
         {
           "date": "2017-07-31",
-          "price": 397.631012
+          "price": 397.631042
         },
         {
           "date": "2017-08-31",
@@ -9864,15 +9864,15 @@
         },
         {
           "date": "2017-09-30",
-          "price": 391.438263
+          "price": 391.438354
         },
         {
           "date": "2017-10-31",
-          "price": 409.017548
+          "price": 409.017609
         },
         {
           "date": "2017-11-30",
-          "price": 378.612274
+          "price": 378.612244
         },
         {
           "date": "2017-12-31",
@@ -9880,11 +9880,11 @@
         },
         {
           "date": "2018-01-31",
-          "price": 391.549042
+          "price": 391.549133
         },
         {
           "date": "2018-02-28",
-          "price": 394.246307
+          "price": 394.246216
         },
         {
           "date": "2018-03-31",
@@ -9892,15 +9892,15 @@
         },
         {
           "date": "2018-04-30",
-          "price": 417.222748
+          "price": 417.222717
         },
         {
           "date": "2018-05-31",
-          "price": 419.61322
+          "price": 419.613159
         },
         {
           "date": "2018-06-30",
-          "price": 386.293945
+          "price": 386.293915
         },
         {
           "date": "2018-07-31",
@@ -9916,15 +9916,15 @@
         },
         {
           "date": "2018-10-31",
-          "price": 368.909882
+          "price": 368.909943
         },
         {
           "date": "2018-11-30",
-          "price": 400.345337
+          "price": 400.345367
         },
         {
           "date": "2018-12-31",
-          "price": 375.814117
+          "price": 375.814087
         },
         {
           "date": "2019-01-31",
@@ -9932,11 +9932,11 @@
         },
         {
           "date": "2019-02-28",
-          "price": 422.628448
+          "price": 422.628479
         },
         {
           "date": "2019-03-31",
-          "price": 433.71994
+          "price": 433.720001
         },
         {
           "date": "2019-04-30",
@@ -9944,19 +9944,19 @@
         },
         {
           "date": "2019-05-31",
-          "price": 455.184692
+          "price": 455.184662
         },
         {
           "date": "2019-06-30",
-          "price": 484.164581
+          "price": 484.164551
         },
         {
           "date": "2019-07-31",
-          "price": 511.020996
+          "price": 511.020966
         },
         {
           "date": "2019-08-31",
-          "price": 515.268188
+          "price": 515.268127
         },
         {
           "date": "2019-09-30",
@@ -9964,7 +9964,7 @@
         },
         {
           "date": "2019-10-31",
-          "price": 477.519226
+          "price": 477.519196
         },
         {
           "date": "2019-11-30",
@@ -9976,11 +9976,11 @@
         },
         {
           "date": "2020-01-31",
-          "price": 533.187866
+          "price": 533.187988
         },
         {
           "date": "2020-02-29",
-          "price": 551.427124
+          "price": 551.427063
         },
         {
           "date": "2020-03-31",
@@ -10000,7 +10000,7 @@
         },
         {
           "date": "2020-07-31",
-          "price": 629.163269
+          "price": 629.163208
         },
         {
           "date": "2020-08-31",
@@ -10008,7 +10008,7 @@
         },
         {
           "date": "2020-09-30",
-          "price": 823.809204
+          "price": 823.809143
         },
         {
           "date": "2020-10-31",
@@ -10020,11 +10020,11 @@
         },
         {
           "date": "2020-12-31",
-          "price": 1190.902222
+          "price": 1190.902344
         },
         {
           "date": "2021-01-31",
-          "price": 1258.368164
+          "price": 1258.368042
         },
         {
           "date": "2021-02-28",
@@ -10032,11 +10032,11 @@
         },
         {
           "date": "2021-03-31",
-          "price": 999.997864
+          "price": 999.997925
         },
         {
           "date": "2021-04-30",
-          "price": 960.267822
+          "price": 960.267761
         },
         {
           "date": "2021-05-31",
@@ -10044,11 +10044,11 @@
         },
         {
           "date": "2021-06-30",
-          "price": 969.797974
+          "price": 969.798035
         },
         {
           "date": "2021-07-31",
-          "price": 934.314392
+          "price": 934.314453
         },
         {
           "date": "2021-08-31",
@@ -10056,7 +10056,7 @@
         },
         {
           "date": "2021-09-30",
-          "price": 914.823486
+          "price": 914.823547
         },
         {
           "date": "2021-10-31",
@@ -10076,7 +10076,7 @@
         },
         {
           "date": "2022-02-28",
-          "price": 888.616516
+          "price": 888.616394
         },
         {
           "date": "2022-03-31",
@@ -10104,11 +10104,11 @@
         },
         {
           "date": "2022-09-30",
-          "price": 1001.098938
+          "price": 1001.098999
         },
         {
           "date": "2022-10-31",
-          "price": 935.125488
+          "price": 935.125549
         },
         {
           "date": "2022-11-30",
@@ -10116,7 +10116,7 @@
         },
         {
           "date": "2022-12-31",
-          "price": 943.394043
+          "price": 943.394104
         },
         {
           "date": "2023-01-31",
@@ -10128,7 +10128,7 @@
         },
         {
           "date": "2023-03-31",
-          "price": 918.403442
+          "price": 918.403503
         },
         {
           "date": "2023-04-30",
@@ -10144,7 +10144,7 @@
         },
         {
           "date": "2023-07-31",
-          "price": 817.586487
+          "price": 817.586548
         },
         {
           "date": "2023-08-31",
@@ -10152,7 +10152,7 @@
         },
         {
           "date": "2023-09-30",
-          "price": 688.257202
+          "price": 688.257141
         },
         {
           "date": "2023-10-31",
@@ -10168,7 +10168,7 @@
         },
         {
           "date": "2024-01-31",
-          "price": 637.060181
+          "price": 637.06012
         },
         {
           "date": "2024-02-29",
@@ -10176,7 +10176,7 @@
         },
         {
           "date": "2024-03-31",
-          "price": 635.810547
+          "price": 635.810486
         },
         {
           "date": "2024-04-30",
@@ -10184,7 +10184,7 @@
         },
         {
           "date": "2024-05-31",
-          "price": 668.071045
+          "price": 668.070984
         },
         {
           "date": "2024-06-30",
